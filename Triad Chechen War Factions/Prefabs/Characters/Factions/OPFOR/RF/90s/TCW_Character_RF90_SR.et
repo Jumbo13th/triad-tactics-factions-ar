@@ -31,7 +31,7 @@ SCR_ChimeraCharacter : "{6AE8F976E6E6D759}Prefabs/Characters/Factions/OPFOR/RF/9
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{22963D69CA50EB9E}Prefabs/Characters/HeadGear/Helmet_SSh68_01/Helmet_SSh68_01_net.et"
+     Prefab "{19BB46F1AA3AD996}Prefabs/Characters/HeadGear/Bandana_01/Bandana_01_olive.et"
     }
     LoadoutSlotInfo Jacket {
      Prefab "{6AE9A9024F5F68CB}Prefabs/Characters/Uniforms/Jacket_M88_VSR93/Jacket_M88_rolledup_VSR93_1.et"
@@ -43,7 +43,7 @@ SCR_ChimeraCharacter : "{6AE8F976E6E6D759}Prefabs/Characters/Factions/OPFOR/RF/9
      Prefab "{6AE9A9024C7CF7FF}Prefabs/Characters/Uniforms/Pants_M88_VSR93/Pants_M88_VSR93_1.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{8266820FFDE17477}Prefabs/Characters/Handwear/Gloves_Wool_01/Gloves_Wool_01.et"
+     Prefab "{74036D3484A3F58B}Prefabs/Characters/Handwear/Gloves_Fingerless_01/Gloves_Fingerless_01.et"
     }
    }
   }

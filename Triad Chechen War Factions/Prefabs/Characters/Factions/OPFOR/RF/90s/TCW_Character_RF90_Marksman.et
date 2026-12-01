@@ -20,7 +20,7 @@ SCR_ChimeraCharacter : "{6AE8F976E6E6D759}Prefabs/Characters/Factions/OPFOR/RF/9
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{22963D69CA50EB9E}Prefabs/Characters/HeadGear/Helmet_SSh68_01/Helmet_SSh68_01_net.et"
+     Prefab "{F8622BF74F87DB94}Prefabs/Characters/HeadGear/Bandana_01/Bandana_01_TTsKO.et"
     }
     LoadoutSlotInfo ArmoredVest {
      Prefab "{6AE915CC98FED7DA}Prefabs/Characters/Vests/Vest_6B5/TCW_Vest_6B5_Sniper.et"

@@ -37,7 +37,7 @@ SCR_ChimeraCharacter : "{6AE8F9765BF22548}Prefabs/Characters/Factions/OPFOR/RF/9
      Prefab "{3DE0155EC9767B98}Prefabs/Items/Equipment/Backpacks/Backpack_Veshmeshok.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{4F71E7468E78DDD2}Prefabs/Characters/Handwear/Gloves_Leather_01/Gloves_Leather_01.et"
+     Prefab "{74036D3484A3F58B}Prefabs/Characters/Handwear/Gloves_Fingerless_01/Gloves_Fingerless_01.et"
     }
    }
   }
