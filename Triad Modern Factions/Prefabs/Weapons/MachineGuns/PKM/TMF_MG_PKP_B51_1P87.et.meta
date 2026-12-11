@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A4C3D98D64B83CAF}Prefabs/Weapons/MachineGuns/PKM/TMF_MG_PKP_B51_1P87.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0ED88A66690CFDE4}Prefabs/Characters/Factions/OPFOR/RF/20s/TMF_Character_RF_MortarGunner.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

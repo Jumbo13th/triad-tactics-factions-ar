@@ -1,0 +1,121 @@
+SCR_ChimeraCharacter : "{1AACE38A84710440}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/RHS_USAF_MARSOC_MC/Character_RHS_USMC_MARSOC_MC_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Rifleman"
+    m_sFaction "RHS_USAF"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{EF3B08807E10A157}Prefabs/Weapons/Rifles/M4A1/Variants/TMF_Rifle_M4A1_BLOCK_II_FSP_SU230_AP.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{731D2A84FF25D5A5}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helmet_ACH_Cov_OCP.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{E0A2A1035FC1B36D}Prefabs/Characters/Vests/Vest_JPC/variants/Vest_JPC_ronin_RGR3.et"
+    }
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{21B331B5FA807997}Prefabs/Characters/Footwear/Boots_Rocky_SV2/Footwear_Rocky_SV2.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{99B347D92F16A6D3}Prefabs/Items/Equipment/Backpacks/backpack_511_rush12/Backpack_511_rush12_od.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{629137270BCB843A}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB842F}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB8429}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{629137270BCB8416}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849C5BB1C2}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849C44C60A}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849DA0DA0D}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6298BB849DE0B6D5}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913738A8F39ED3}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913738A8F39EC1}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{62913738A8F39EC3}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B1188A4243769B8}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/Pouch1/Pouch_avs_front_elastic_RGR.et"
+     PrefabsToSpawn {
+      "{DD3B6A70875801D9}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M856A1_Tracer.et" "{DD3B6A70875801D9}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M856A1_Tracer.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B11BB566B35F960}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/Tako/Pouch_AVS_MBITR_Radio_RGR.et"
+     PrefabsToSpawn {
+      "{510D91A66E248734}Prefabs/Items/Equipment/Radios/TMF_Radio_ANPRC152A_USArmy.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B11F65618F809B6}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/saw/Pouch_PCGEN3_util.et"
+     PrefabsToSpawn {
+      "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B113F8E6790E5F4}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/pistolpouch2/Pouch_Highspeed_Pistol_MC.et"
+     PrefabsToSpawn {
+      "{8FF49793853DB2F9}Prefabs/Weapons/Magazines/m17_magazines/Magazine_9x19_m17_17rnd_M1152.et" "{8FF49793853DB2F9}Prefabs/Weapons/Magazines/m17_magazines/Magazine_9x19_m17_17rnd_M1152.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B117ED7667C550E}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/tako/Pouch_PCGEN3_takoPouch.et"
+     PrefabsToSpawn {
+      "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B1144EAFB0B6391}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/tako2/Pouch_PCGEN3_takoPouch.et"
+     PrefabsToSpawn {
+      "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B11EBF1D237FBB8}" {
+     TargetStorage "Vest/Vest_JPC_ronin_RGR3.et/m67_1/Pouch_Filbe_M67_2.et"
+     PrefabsToSpawn {
+      "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et" "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et" "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et" "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B11206ECEE07EBA}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+     PrefabsToSpawn {
+      "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{13772C903CB5E4F7}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded.et" "{61D4F80E49BF9B12}Prefabs/Items/Equipment/Compass/Compass_SY183.et" "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B1191EF958ACC96}" {
+     TargetStorage "Back/Backpack_511_rush12_od.et"
+     PrefabsToSpawn {
+      "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et" "{9749CCE07F466A68}Prefabs/Weapons/Magazines/Pmag/Magazine_556x45_PmagWindowed_30rnd_M995.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,6 +1,12 @@
 SCR_FactionManager : "{A242612865F2A48E}Prefabs/MP/Managers/Factions/FactionManager_Base.et" {
  ID "56B2B4776E6E4499"
  Factions {
+  SCR_Faction "{5978B9CE6585BBE8}" {
+   m_bIsPlayable 1
+  }
+  SCR_Faction "{5CC8DE37E1FF0F7A}" {
+   m_bIsPlayable 1
+  }
   SCR_Faction "{69E9463F05C24419}" : "{8B88A2F5CEEC92E4}Configs/Factions/NAPA.conf" {
   }
   SCR_Faction "{69ED4AD691711FDC}" : "{B15B39077B0E1055}Configs/Factions/CDF.conf" {

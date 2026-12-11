@@ -1,0 +1,14 @@
+GenericEntity : "{559290E2A7D633FE}Prefabs/Weapons/MachineGuns/PKM/MG_PKP_B51.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{6986E30BA1ED6D85}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot "{6986E30BAD65ACA4}" {
+      Prefab "{349DE19C84303C7B}Prefabs/Weapons/Attachments/Optics/1p87/Optic_1P87_new.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F0324C343F0F8AED}Prefabs/Weapons/Rifles/AK74M/variants/TMF_Rifle_AK74M_npz_rail_gp25_1p87_1p90_AP.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

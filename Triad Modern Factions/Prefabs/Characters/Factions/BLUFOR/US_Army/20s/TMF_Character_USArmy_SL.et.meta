@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{529A1E4B04B585FE}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SL.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
