@@ -1,0 +1,125 @@
+SCR_AIGroup : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "Special Forces Team (US Army)"
+    m_sFaction "RHS_USAF"
+    m_aAuthoredLabels + {
+     FACTION_RHS_USAF TRAIT_EXPLOSIVE TRAIT_OPTICS
+    }
+    m_aAutoLabels {
+     GROUPSIZE_MEDIUM
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{604482963251834C}" {
+      m_Value 450
+     }
+     SCR_EntityBudgetValue "{609AE1834A64CEC1}" {
+      m_Value 6
+     }
+    }
+    m_EntityChildrenBudgetCost {
+     SCR_EntityBudgetValue "{3B1B286AFB78476E}" {
+      m_BudgetType AI
+      m_Value 6
+     }
+    }
+    m_bUseUIInfoName 1
+    m_MilitarySymbol SCR_MilitarySymbol "{C9AADFF02C6B58B2}" {
+     m_Identity BLUFOR
+     m_Dimension LAND
+     m_Icons RECON
+     m_Amplifier TEAM
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Identity BLUFOR
+    m_Icons RECON
+    m_Amplifier TEAM
+   }
+  }
+  SCR_PreviewEntityComponent "{E807DF8BAAC3D8CB}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{2FF14B9E83D9E751}" {
+     m_iParentID -1
+     m_Mesh ""
+     m_Flags 3
+     m_Shape MESH
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{2B804EDA0070BB62}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{46ADF8BED1C780B8}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 3 0 -3
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{43AF4089EE30F660}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition -3 0 -3
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{640108741B70FF1D}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 6 0 -6
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{FC9E9E3BAECAA4FC}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition -6 0 -6
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{7D392DF2F394D139}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 9 0 -9
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+ coords 0 0 0
+ m_faction "RHS_USAF"
+ m_aUnitPrefabSlots {
+  "{F0A861E51A44C587}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_SL.et" "{3477811A21DE692F}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_GL.et" "{FD2BAB6228FC9E5D}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Sapper.et" "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et" "{3DD67668AEED9D4C}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Rifleman.et" "{FB4F7D217E79B123}Prefabs/Characters/Factions/BLUFOR/US_Army/20s/TMF_Character_USArmy_SF_Marksman.et"
+ }
+}
