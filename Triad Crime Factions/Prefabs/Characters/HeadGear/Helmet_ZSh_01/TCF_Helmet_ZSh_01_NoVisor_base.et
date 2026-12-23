@@ -1,0 +1,61 @@
+GameEntity : "{EC0071079B219026}Prefabs/Characters/Core/Headgear_Helmet_Base.et" {
+ ID "50D4E2187B1C4408"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{D12534B2F7CF5E9B}Assets/Characters/HeadGear/Helmet_ZSh_01/TCF_Helmet_ZSh_01_NoVisor_item.xob"
+  }
+  SCR_ArmorDamageManagerComponent "{5E208A6BCC801EAE}" {
+   "Additional hit zones" {
+    SCR_ArmorHitZone helmet {
+     ColliderNames {
+      "UTM_TCF_Helmet_ZSh_01_NoVisor"
+     }
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{5244E443130B31B9}" {
+     Name "#TCF_Items_Helmet_ZSh_01"
+     Description "#TCF_Items_Helmet_ZSh_01_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{52C8D60148D60362}" {
+     Weight 1.8
+     SizeSetupStrategy Manual
+     ItemDimensions 20 20 20
+     ItemVolume 2500
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D2D35767351900}" {
+      CameraDistanceToItem 2.1
+      CameraOffset 0 -0.02 0
+      PreviewWornModel 0
+     }
+    }
+   }
+  }
+  SCR_SoundDataComponent "{5B18D20B1F8073E0}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{0737072109E39224}Sounds/Items/_SharedData/Drop/Items_Drop_Helmet.acp"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   AreaType LoadoutHeadCoverArea "{6B2CC5D1E60F4C87}" {
+   }
+   WornModel "{9A713E4FA03D9FBC}Assets/Characters/HeadGear/Helmet_ZSh_01/TCF_Helmet_ZSh_01_NoVisor.xob"
+   ItemModel "{D12534B2F7CF5E9B}Assets/Characters/HeadGear/Helmet_ZSh_01/TCF_Helmet_ZSh_01_NoVisor_item.xob"
+   SoundInt 120
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   ActionContexts {
+    UserActionContext "{5112706CD4157AF3}" {
+     Position PointInfo "{5112706CD4157AF0}" {
+      Offset 0 0.1 0
+     }
+    }
+   }
+  }
+ }
+}

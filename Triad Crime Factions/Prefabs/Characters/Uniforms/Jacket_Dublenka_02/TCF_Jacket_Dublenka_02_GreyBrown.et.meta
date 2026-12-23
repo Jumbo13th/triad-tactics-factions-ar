@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B295E57B5BE0DA4}Prefabs/Characters/Uniforms/Jacket_Dublenka_02/TCF_Jacket_Dublenka_02_GreyBrown.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.emat" {
+ CavityFromAO 0.435
+ BCRMap "{8FCD06462DCAC7FB}Assets/Characters/Uniforms/Pants_Suit_01/Data/TCF_Pants_Suit_01_Item_Navy_BCR.edds"
+ NMOMap "{FC12BCABC420D05A}Assets/Characters/Uniforms/Pants_Suit_01/Data/Pants_Suit_01_Item_Black_NMO.edds"
+}

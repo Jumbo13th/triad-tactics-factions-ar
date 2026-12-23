@@ -1,0 +1,26 @@
+GameEntity : "{5E33F6C4E39F5029}Prefabs/Characters/Uniforms/Pants_R51/Pants_R51_base.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Items_Pants_R51_Sneg"
+     Description "#TCF_Items_Pants_R51_Sneg_Description"
+    }
+   }
+   MaxCumulativeVolume 2500
+   MaxItemSize 20 20 20
+   m_fMaxWeight 15
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B2AE242CB467304}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_R51_Sneg.emat"
+    "{6B2AE242CB467304}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_R51_Sneg.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B2AE242CB467304}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_R51_Sneg.emat"
+    "{6B2AE242CB467304}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_R51_Sneg.emat"
+   }
+  }
+ }
+}

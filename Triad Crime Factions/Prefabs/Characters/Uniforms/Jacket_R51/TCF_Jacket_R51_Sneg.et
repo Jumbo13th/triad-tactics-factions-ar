@@ -1,0 +1,28 @@
+GameEntity : "{9FFEA53F71A2D4FC}Prefabs/Characters/Uniforms/Jacket_R51/Jacket_R51_base.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Items_Jacket_R51_Sneg"
+     Description "#TCF_Items_Jacket_R51_Sneg_Description"
+    }
+   }
+   MaxCumulativeVolume 2500
+   MaxItemSize 20 20 20
+   m_fMaxWeight 15
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B2AE242B55DFBFD}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Sneg.emat"
+    "{6B2AE242B55DFBFD}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Sneg.emat"
+    "{D24216442E76C750}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_OMON_Patches.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B2AE242D27D974F}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Sneg_item.emat"
+    "{6B2AE242D27D974F}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Sneg_item.emat"
+    "{01A431ED7BC7FA0A}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_OMON_Patches_item.emat"
+   }
+  }
+ }
+}

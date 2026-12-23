@@ -1,0 +1,124 @@
+GenericEntity : "{5879D8E9C56E358D}Prefabs/Items/Core/Radio_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  BaseRadioComponent "{5A30BAE7673C63CA}" {
+   "Encryption key" "coldBorscht"
+   "Turned on" 1
+   Transceivers {
+    RadioTransceiver "{50D4C6418BC9A270}" {
+     ChannelFrequency 38000
+     "Transmitting Range" 1300
+     "Min tunable frequency" 38000
+     "Max tunable frequency" 54000
+     "Frequency resolution" 200
+    }
+   }
+  }
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#TCF_Phone_Mobile_Name"
+     Description "#TCF_Phone_Mobile_Description"
+     Icon "{FBCD00EC4D6E84B8}Assets/Items/Phone/Data/TCF_Phone_Icon_UI.edds"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.17
+     SizeSetupStrategy Manual
+     ItemVolume 150
+     RestingUP Backward
+     RestingAdditiveOffsetLS 0 0 -0.04
+     RestingAdditiveRotationLS 0 24.2 0
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{5A6CAA8CFDE548B4}" {
+     AnimationInstance "{903E4A0B96B34B8F}Assets/Items/Equipment/workspaces/MX991_player.asi"
+     AnimationAttachments {
+      AnimationAttachmentInfo "{5A6CAA8CF412C7E0}" {
+       AnimGraph "{82906ACD75DF8523}Assets/Items/Equipment/workspaces/Flashlight_MX991.agr"
+       AnimInstance "{903E4A0B96B34B8F}Assets/Items/Equipment/workspaces/MX991_player.asi"
+       BindingName "Gadget"
+      }
+     }
+     AllowInspection 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{563D3423A90ABB56}" {
+      CameraPreset Back
+      CameraOrbitAngles -15 0 0
+      CameraDistanceToItem 1
+      FOV 10
+     }
+     SCR_VONPreviewAttributes "{5D707E054190B8A2}" {
+      CameraPreset Back
+      CameraOrbitAngles -15 0 30
+      CameraDistanceToItem 0.7
+      FOV 32
+     }
+    }
+    CommonItemType "RADIO"
+    m_SlotType SLOT_GADGETS_STORAGE
+   }
+  }
+  MeshObject "{5A30BAE7673C63D1}" {
+   Object "{25C3181836866E93}Assets/Items/Phone/TCF_Phone.xob"
+  }
+  RigidBody "{5A30BAE7673C63D3}" {
+   Mass 0.17
+   CenterOfMass 0.006 0.111 0.03
+   LinearDamping 0.5
+   AngularDamping 0.5
+   ModelGeometry 1
+   CCDRadius 0.012
+  }
+  SCR_RadioComponent "{5A30BAE7673C63D4}" {
+   m_eAnimVariable MX991
+   m_iRadioType R148
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   ActionContexts {
+    UserActionContext "{508AC2ABEC97066C}" {
+     ContextName "default"
+     Position PointInfo "{508AC2ABEAC4A0F5}" {
+      Offset 0.006 0.111 0.03
+     }
+     Radius 0.12
+    }
+    UserActionContext "{5A6CAA8CDCA54F97}" {
+     ContextName "knob_channel"
+     Position PointInfo "{5A6CAA8CD756C926}" {
+      Offset 0.006 0.09 0.024
+     }
+     Radius 0.15
+    }
+    UserActionContext "{5AD2CBA91FF57240}" {
+     ContextName "knob_toggle"
+     Position PointInfo "{5AD2CBA9093D683A}" {
+      Offset 0.006 0.18 0.034
+     }
+     Radius 0.1
+    }
+   }
+   additionalActions {
+    SCR_RadioTuningUserAction "{5A6CAA8CB2643D8B}" {
+     ParentContextList {
+      "knob_channel"
+     }
+     UIInfo UIInfo "{5A6CAA8CA96491AC}" {
+     }
+    }
+    SCR_RadioTuningUserAction "{5A6CAA8CA23C51D7}" {
+     ParentContextList {
+      "knob_channel"
+     }
+     UIInfo UIInfo "{5A6CAA8C99BBBD45}" {
+     }
+     m_bTuneUp 1
+    }
+    SCR_RadioToggleUserAction "{5AD2CBA925EAE542}" {
+     ParentContextList {
+      "knob_toggle"
+     }
+    }
+   }
+  }
+ }
+}

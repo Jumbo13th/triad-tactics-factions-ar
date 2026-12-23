@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B295E57CECECDC5}Prefabs/Characters/Uniforms/Jacket_Tracksuit_03/TCF_Jacket_Tracksuit_03_Claret.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

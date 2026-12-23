@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B2993910A2F0005}Prefabs/Characters/Uniforms/Jacket_Olimpiyka_01/TCF_Jacket_Olimpiyka_01_Bottle.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

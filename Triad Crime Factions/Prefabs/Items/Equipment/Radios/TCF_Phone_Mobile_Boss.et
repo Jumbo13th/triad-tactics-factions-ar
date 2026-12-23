@@ -1,0 +1,32 @@
+GenericEntity : "{DA23AF415B54AD5F}Prefabs/Items/Equipment/Radios/TCF_Phone_Mobile.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  BaseRadioComponent "{5A30BAE7673C63CA}" {
+   Transceivers {
+    RadioTransceiver "{5A8E721FF1146F15}" {
+     ChannelFrequency 58000
+     "Transmitting Range" 1300
+     "Min tunable frequency" 38000
+     "Max tunable frequency" 60000
+     "Frequency resolution" 200
+    }
+   }
+  }
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#TCF_Phone_Mobile_Boss_Name"
+     Description "#TCF_Phone_Mobile_Boss_Description"
+    }
+   }
+  }
+  MeshObject "{5A30BAE7673C63D1}" {
+   Materials {
+    MaterialAssignClass "{6B2F0C1998120001}" {
+     SourceMaterial "TCF_Phone"
+     AssignedMaterial "{3E1E3F815BB3D021}Assets/Items/Phone/Data/TCF_Phone_Burgundy.emat"
+    }
+   }
+  }
+ }
+}

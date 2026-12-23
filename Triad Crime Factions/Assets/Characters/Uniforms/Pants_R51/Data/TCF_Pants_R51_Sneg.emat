@@ -1,0 +1,12 @@
+MatPBRMulti : "{0FB93B007F4E3A39}Assets/_BaseMaterials/Characters_MatPBRMulti.emat" {
+ CavityFromAO 1
+ VFXMap "{1932E16FAF7B547F}Assets/Characters/Uniforms/Pants_M88/Data/Pants_m88_01_VFX.edds" 
+ DirtUserOpacity 1
+ DirtOpacity 3
+ DirtRoughness 1.2
+ DirtBCRMap "{AF397054079FCA57}Assets/Characters/Uniforms/Pants_M88/Data/Pants_m88_01_wound_BCR.edds" 
+ BCR_1 "{7A0234539D2036D1}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_R51_Sneg_BCR.edds"
+ NMO_1 "{1BD9078DED06639F}Assets/Characters/Uniforms/Pants_R51/Data/Pants_R51_NMO.edds"
+ DetNormal_1 1
+ Roughness_1 1
+}

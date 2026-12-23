@@ -1,0 +1,34 @@
+GameEntity : "{FDE8FE2A2AF060BF}Prefabs/Characters/Uniforms/Jacket_R51/Jacket_R51_Black.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{5DFF76F39B31DABF}Assets/Characters/Uniforms/Jacket_R51/TCF_Jacket_R51_Plain_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Items_Jacket_R51_Black_Plain"
+     Description "#TCF_Items_Jacket_R51_Plain_Description"
+    }
+   }
+   MaxCumulativeVolume 2500
+   MaxItemSize 20 20 20
+   m_fMaxWeight 15
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{B228B91B242D80E6}Assets/Characters/Uniforms/Jacket_R51/TCF_Jacket_R51_Plain.xob"
+   ItemModel "{5DFF76F39B31DABF}Assets/Characters/Uniforms/Jacket_R51/TCF_Jacket_R51_Plain_item.xob"
+   DeflatedModel "{6B32119169FEE3A4}Assets/Characters/Uniforms/Jacket_R51/TCF_Jacket_R51_Plain_Deflated.xob"
+   WornMaterialsOverride {
+    "{6B2AE24238AB23AA}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Black_Plain.emat"
+    "{6B2AE24238AB23AA}Assets/Characters/Uniforms/Jacket_R51/Data/TCF_Jacket_R51_Black_Plain.emat"
+    "{D24216442E76C750}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_OMON_Patches.emat"
+   }
+   ItemMaterialsOverride {
+    "{E8D23A7AD28D8C19}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_Black_item.emat"
+    "{E8D23A7AD28D8C19}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_Black_item.emat"
+    "{01A431ED7BC7FA0A}Assets/Characters/Uniforms/Jacket_R51/Data/Jacket_R51_OMON_Patches_item.emat"
+   }
+  }
+ }
+}

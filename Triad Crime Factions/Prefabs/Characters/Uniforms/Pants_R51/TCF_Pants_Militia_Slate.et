@@ -1,0 +1,26 @@
+GameEntity : "{5EB4038629C0D6CE}Prefabs/Characters/Uniforms/Pants_R51/Pants_R51_Black.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Items_Pants_Militia_Slate"
+     Description "#TCF_Items_Pants_Militia_Slate_Description"
+    }
+   }
+   MaxCumulativeVolume 2500
+   MaxItemSize 20 20 20
+   m_fMaxWeight 15
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B2ADFB85FB10348}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_Militia_Slate.emat"
+    "{6B2ADFB85FB10348}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_Militia_Slate.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B2ADFB85FB10348}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_Militia_Slate.emat"
+    "{6B2ADFB85FB10348}Assets/Characters/Uniforms/Pants_R51/Data/TCF_Pants_Militia_Slate.emat"
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+GameEntity : "{CBFD81A308985DCD}Prefabs/Characters/Uniforms/Jacket_WoolCoat_01/Jacket_WoolCoat_01_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{299E2D70B2C2E9F8}Assets/Characters/Uniforms/Jacket_WoolCoat_01/TCF_Jacket_WoolCoat_01_Suit_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Jacket_WoolCoat_01_Black_Suit_Name"
+     Description "#TCF_Jacket_WoolCoat_01_Black_Suit_Description"
+    }
+   }
+   MaxCumulativeVolume 6000
+   MaxItemSize 40 40 40
+   m_fMaxWeight 20
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{A74635812C8C5B1D}Assets/Characters/Uniforms/Jacket_WoolCoat_01/TCF_Jacket_WoolCoat_01_Suit.xob"
+   ItemModel "{299E2D70B2C2E9F8}Assets/Characters/Uniforms/Jacket_WoolCoat_01/TCF_Jacket_WoolCoat_01_Suit_item.xob"
+   DeflatedModel "{3746ABE7794D7C97}Assets/Characters/Uniforms/Jacket_WoolCoat_01/TCF_Jacket_WoolCoat_01_Suit_Deflated.xob"
+   WornMaterialsOverride {
+    "{7E57B6D4C1EF4102}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Black.emat"
+    "{0E19E9ED4059EAF5}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Panels_Black.emat"
+    "{373F32A23FCC8EFA}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Front_Black.emat"
+    "{85900A8F1A936DEE}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Shirt.emat"
+   }
+   ItemMaterialsOverride {
+    "{0E19E9ED4059EAF5}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Panels_Black.emat"
+    "{7E57B6D4C1EF4102}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Black.emat"
+    "{373F32A23FCC8EFA}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Front_Black.emat"
+    "{85900A8F1A936DEE}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Shirt.emat"
+   }
+  }
+ }
+}

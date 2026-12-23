@@ -1,0 +1,30 @@
+GameEntity : "{247B051D827813E4}Prefabs/Characters/Uniforms/Jacket_NylonWinter_01/Jacket_NylonWinter_01_Black_SOBR.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Items_Jacket_NylonWinter_01_Militia"
+     Description "#TCF_Items_Jacket_NylonWinter_01_Militia_Description"
+    }
+   }
+   MaxCumulativeVolume 2500
+   MaxItemSize 20 20 20
+   m_fMaxWeight 15
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B2ADFB8C4BAF9F1}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Shell.emat"
+    "{6B2ADFB8669A8FF3}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Trim.emat"
+    "{E4CF6F95C84AE8DD}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/Jacket_NylonWinter_01_Knit.emat"
+    "{6B2ADFB8086EDE7A}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Patches.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B2ADFB8A77D1FD2}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Shell_item.emat"
+    "{6B2ADFB8669A8FF3}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Trim.emat"
+    "{E4CF6F95C84AE8DD}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/Jacket_NylonWinter_01_Knit.emat"
+    "{6B2ADFB8086EDE7A}Assets/Characters/Uniforms/Jacket_NylonWinter_01/Data/TCF_Jacket_NylonWinter_01_Militia_Patches.emat"
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+SCR_FactionManager : "{A242612865F2A48E}Prefabs/MP/Managers/Factions/FactionManager_Base.et" {
+ ID "56B2B4776E6E4499"
+ Factions {
+  SCR_Faction "{6B295ED897E40054}" : "{6B295E5775CEFF95}Configs/Factions/MVD.conf" {
+  }
+  SCR_Faction "{6B295ED89CCC0055}" : "{6B295E577D59FF90}Configs/Factions/OPG_UDARNIK.conf" {
+  }
+  SCR_Faction "{6B295ED885270056}" : "{6B295E57763FFF8B}Configs/Factions/OPG_KAMENSKIE.conf" {
+  }
+ }
+}

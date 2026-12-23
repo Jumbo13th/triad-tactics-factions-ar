@@ -1,0 +1,30 @@
+GameEntity : "{CBFD81A308985DCD}Prefabs/Characters/Uniforms/Jacket_WoolCoat_01/Jacket_WoolCoat_01_base.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TCF_Jacket_WoolCoat_01_Navy_Name"
+     Description "#TCF_Jacket_WoolCoat_01_Navy_Description"
+    }
+   }
+   MaxCumulativeVolume 6000
+   MaxItemSize 40 40 40
+   m_fMaxWeight 20
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{468CAE46B9072725}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Navy.emat"
+    "{FDF52A9BF6AC3AF6}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Panels_Navy.emat"
+    "{648C5DF0E78B138C}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Front_Navy.emat"
+    "{2DD7A2B7C9352B97}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/Jacket_WoolCoat_01_Knit.emat"
+   }
+   ItemMaterialsOverride {
+    "{FDF52A9BF6AC3AF6}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Panels_Navy.emat"
+    "{468CAE46B9072725}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Navy.emat"
+    "{648C5DF0E78B138C}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Front_Navy.emat"
+    "{2DD7A2B7C9352B97}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/Jacket_WoolCoat_01_Knit.emat"
+   }
+  }
+ }
+}

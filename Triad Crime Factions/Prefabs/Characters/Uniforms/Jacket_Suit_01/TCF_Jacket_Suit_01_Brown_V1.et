@@ -1,0 +1,10 @@
+GameEntity : "{52AB6EC3FE535303}Prefabs/Characters/Uniforms/Jacket_Suit_01/Jacket_Suit_01_Brown_V1.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   MaxCumulativeVolume 4000
+   MaxItemSize 40 40 40
+   m_fMaxWeight 20
+  }
+ }
+}

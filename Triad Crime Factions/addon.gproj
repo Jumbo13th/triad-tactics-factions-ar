@@ -1,0 +1,314 @@
+GameProject {
+ ID "TriadCrimeFactions"
+ GUID "6B295EF55148E972"
+ TITLE "Triad Crime Factions"
+ Dependencies {
+  "58D0FB3206B6F859" "595F2BF2F44836FB" "DEADC0DE00000001" "6912F9D48E9C8422" "620E584B1D2C96A4" "69835BB39580B1B7" "6910798D6DE6EA61" "61BD6595183FCEBD"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{6B295EF526143076}" {
+    StringTables {
+     StringTableDefinition "{6B295EF563508E28}" {
+      StringTableSource "{6B295ED8CD2A0085}Language/tcf_localization.st"
+      Languages {
+       LanguageDefinition "{6B295EF5FCB2B373}" {
+        Code "cs_cz"
+        StringTableRuntime "{6B295ED87E000086}Language/tcf_localization.cs_cz.conf"
+       }
+       LanguageDefinition "{6B295EF5D04E029F}" {
+        Code "de_de"
+        StringTableRuntime "{6B295ED865A60087}Language/tcf_localization.de_de.conf"
+       }
+       LanguageDefinition "{6B295EF5C67C11D5}" {
+        Code "en_us"
+        StringTableRuntime "{6B295ED858CC0088}Language/tcf_localization.en_us.conf"
+       }
+       LanguageDefinition "{6B295EF55FF64493}" {
+        Code "es_es"
+        StringTableRuntime "{6B295ED8E2FE0089}Language/tcf_localization.es_es.conf"
+       }
+       LanguageDefinition "{6B295EF5D4C4DE9A}" {
+        Code "fr_fr"
+        StringTableRuntime "{6B295ED8A0A4008A}Language/tcf_localization.fr_fr.conf"
+       }
+       LanguageDefinition "{6B295EF5E69736DB}" {
+        Code "it_it"
+        StringTableRuntime "{6B295ED8532A008B}Language/tcf_localization.it_it.conf"
+       }
+       LanguageDefinition "{6B295EF5FE376D98}" {
+        Code "ja_jp"
+        StringTableRuntime "{6B295ED80EC5008C}Language/tcf_localization.ja_jp.conf"
+       }
+       LanguageDefinition "{6B295EF5080B4421}" {
+        Code "ko_kr"
+        StringTableRuntime "{6B295ED8D8D8008D}Language/tcf_localization.ko_kr.conf"
+       }
+       LanguageDefinition "{6B295EF5B2789C88}" {
+        Code "pl_pl"
+        StringTableRuntime "{6B295ED87828008E}Language/tcf_localization.pl_pl.conf"
+       }
+       LanguageDefinition "{6B295EF5ACF5242D}" {
+        Code "pt_br"
+        StringTableRuntime "{6B295ED8E6A3008F}Language/tcf_localization.pt_br.conf"
+       }
+       LanguageDefinition "{6B295EF56A7B8EE9}" {
+        Code "ru_ru"
+        StringTableRuntime "{6B295ED870670090}Language/tcf_localization.ru_ru.conf"
+       }
+       LanguageDefinition "{6B295EF59FFE46B2}" {
+        Code "uk_ua"
+        StringTableRuntime "{6B295ED8F2FB0091}Language/tcf_localization.uk_ua.conf"
+       }
+       LanguageDefinition "{6B295EF501F023E8}" {
+        Code "zh_cn"
+        StringTableRuntime "{6B295ED834730092}Language/tcf_localization.zh_cn.conf"
+       }
+      }
+     }
+     StringTableDefinition "{6B2ADCBB777C6E81}" {
+      StringTableSource "{6B2ADCBBD77BF720}Language/tcf_militia.st"
+      Languages {
+       LanguageDefinition "{6B2ADCBB98101929}" {
+        Code "cs_cz"
+        StringTableRuntime "{6B2ADCBBF37C0BEE}Language/tcf_militia.cs_cz.conf"
+       }
+       LanguageDefinition "{6B2ADCBB8B474829}" {
+        Code "de_de"
+        StringTableRuntime "{6B2ADCBBC12C229E}Language/tcf_militia.de_de.conf"
+       }
+       LanguageDefinition "{6B2ADCBBC0AC1D14}" {
+        Code "en_us"
+        StringTableRuntime "{6B2ADCBB9098DA28}Language/tcf_militia.en_us.conf"
+       }
+       LanguageDefinition "{6B2ADCBBF9077963}" {
+        Code "es_es"
+        StringTableRuntime "{6B2ADCBB892D86C0}Language/tcf_militia.es_es.conf"
+       }
+       LanguageDefinition "{6B2ADCBB0F30B19F}" {
+        Code "fr_fr"
+        StringTableRuntime "{6B2ADCBBD8969C81}Language/tcf_militia.fr_fr.conf"
+       }
+       LanguageDefinition "{6B2ADCBB9220E73E}" {
+        Code "it_it"
+        StringTableRuntime "{6B2ADCBB9A92A7D3}Language/tcf_militia.it_it.conf"
+       }
+       LanguageDefinition "{6B2ADCBB68419E6F}" {
+        Code "ja_jp"
+        StringTableRuntime "{6B2ADCBB9CEA5FAD}Language/tcf_militia.ja_jp.conf"
+       }
+       LanguageDefinition "{6B2ADCBBB3366F5D}" {
+        Code "ko_kr"
+        StringTableRuntime "{6B2ADCBB8D949E50}Language/tcf_militia.ko_kr.conf"
+       }
+       LanguageDefinition "{6B2ADCBB7A65D623}" {
+        Code "pl_pl"
+        StringTableRuntime "{6B2ADCBB793971BD}Language/tcf_militia.pl_pl.conf"
+       }
+       LanguageDefinition "{6B2ADCBB2AEAD91E}" {
+        Code "pt_br"
+        StringTableRuntime "{6B2ADCBBE85EEB05}Language/tcf_militia.pt_br.conf"
+       }
+       LanguageDefinition "{6B2ADCBB84560ABD}" {
+        Code "ru_ru"
+        StringTableRuntime "{6B2ADCBB9E6249F5}Language/tcf_militia.ru_ru.conf"
+       }
+       LanguageDefinition "{6B2ADCBB15871D7B}" {
+        Code "uk_ua"
+        StringTableRuntime "{6B2ADCBB122FD433}Language/tcf_militia.uk_ua.conf"
+       }
+       LanguageDefinition "{6B2ADCBBC0A10080}" {
+        Code "zh_cn"
+        StringTableRuntime "{6B2ADCBB2B97D4F6}Language/tcf_militia.zh_cn.conf"
+       }
+      }
+     }
+     StringTableDefinition "{6B2F0C1998120100}" {
+      StringTableSource "{FA9D44B04BD6BC97}Language/TCF_Phone.st"
+      Languages {
+       LanguageDefinition "{6B2F0C1998120101}" {
+        Code "cs_cz"
+        StringTableRuntime "{2B9EC80E086E3E70}Language/TCF_Phone.cs_cz.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120102}" {
+        Code "de_de"
+        StringTableRuntime "{FEE0D23D1BCD2F50}Language/TCF_Phone.de_de.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120103}" {
+        Code "en_us"
+        StringTableRuntime "{A0105876713E2A51}Language/TCF_Phone.en_us.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120104}" {
+        Code "es_es"
+        StringTableRuntime "{655C15FF9F3C414E}Language/TCF_Phone.es_es.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120105}" {
+        Code "fr_fr"
+        StringTableRuntime "{DEF4E0C879BFA24C}Language/TCF_Phone.fr_fr.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120106}" {
+        Code "it_it"
+        StringTableRuntime "{5EE86FFCD49D21B5}Language/TCF_Phone.it_it.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120107}" {
+        Code "ja_jp"
+        StringTableRuntime "{4EF3D26EEAEC111E}Language/TCF_Phone.ja_jp.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120108}" {
+        Code "ko_kr"
+        StringTableRuntime "{EE4DFAC279C11221}Language/TCF_Phone.ko_kr.conf"
+       }
+       LanguageDefinition "{6B2F0C1998120109}" {
+        Code "pl_pl"
+        StringTableRuntime "{B23C5C38C72E8E5D}Language/TCF_Phone.pl_pl.conf"
+       }
+       LanguageDefinition "{6B2F0C199812010A}" {
+        Code "pt_br"
+        StringTableRuntime "{674BC6F4FCD044E7}Language/TCF_Phone.pt_br.conf"
+       }
+       LanguageDefinition "{6B2F0C199812010B}" {
+        Code "ru_ru"
+        StringTableRuntime "{320AD25C61A92191}Language/TCF_Phone.ru_ru.conf"
+       }
+       LanguageDefinition "{6B2F0C199812010C}" {
+        Code "uk_ua"
+        StringTableRuntime "{B85287AA0D879FC4}Language/TCF_Phone.uk_ua.conf"
+       }
+       LanguageDefinition "{6B2F0C199812010D}" {
+        Code "zh_cn"
+        StringTableRuntime "{62E2E99734274FD9}Language/TCF_Phone.zh_cn.conf"
+       }
+      }
+     }
+     StringTableDefinition "{6B295EF55A347897}" {
+      StringTableSource "{6B295ED8A293836A}Language/tcf_police.st"
+      Languages {
+       LanguageDefinition "{6B295EF5A7F795BC}" {
+        Code "cs_cz"
+        StringTableRuntime "{6B295ED87D8F8B42}Language/tcf_police.cs_cz.conf"
+       }
+       LanguageDefinition "{6B295EF5101C6491}" {
+        Code "de_de"
+        StringTableRuntime "{6B295ED8EB696A27}Language/tcf_police.de_de.conf"
+       }
+       LanguageDefinition "{6B295EF5F4DBE0F1}" {
+        Code "en_us"
+        StringTableRuntime "{6B295ED8667601A9}Language/tcf_police.en_us.conf"
+       }
+       LanguageDefinition "{6B295EF56105152F}" {
+        Code "es_es"
+        StringTableRuntime "{6B295ED88FA9CD36}Language/tcf_police.es_es.conf"
+       }
+       LanguageDefinition "{6B295EF506B9976A}" {
+        Code "fr_fr"
+        StringTableRuntime "{6B295ED8EA76E50C}Language/tcf_police.fr_fr.conf"
+       }
+       LanguageDefinition "{6B295EF501058BEF}" {
+        Code "it_it"
+        StringTableRuntime "{6B295ED8D31E9A19}Language/tcf_police.it_it.conf"
+       }
+       LanguageDefinition "{6B295EF56EEA58D4}" {
+        Code "ja_jp"
+        StringTableRuntime "{6B295ED8AEA430F7}Language/tcf_police.ja_jp.conf"
+       }
+       LanguageDefinition "{6B295EF5677102B1}" {
+        Code "ko_kr"
+        StringTableRuntime "{6B295ED8BBE6CCE6}Language/tcf_police.ko_kr.conf"
+       }
+       LanguageDefinition "{6B295EF5E74273DB}" {
+        Code "pl_pl"
+        StringTableRuntime "{6B295ED841F08B76}Language/tcf_police.pl_pl.conf"
+       }
+       LanguageDefinition "{6B295EF5998B7379}" {
+        Code "pt_br"
+        StringTableRuntime "{6B295ED8A3676F4A}Language/tcf_police.pt_br.conf"
+       }
+       LanguageDefinition "{6B295EF55C0186CD}" {
+        Code "ru_ru"
+        StringTableRuntime "{6B295ED8CC372B28}Language/tcf_police.ru_ru.conf"
+       }
+       LanguageDefinition "{6B295EF5EF671F80}" {
+        Code "uk_ua"
+        StringTableRuntime "{6B295ED8959EE1C0}Language/tcf_police.uk_ua.conf"
+       }
+       LanguageDefinition "{6B295EF502ACB2B4}" {
+        Code "zh_cn"
+        StringTableRuntime "{6B295ED83C71C52D}Language/tcf_police.zh_cn.conf"
+       }
+      }
+     }
+     StringTableDefinition "{6B2F5A1000000100}" {
+      StringTableSource "{0F5592B2FF2495B4}Language/tcf_suits.st"
+      Languages {
+       LanguageDefinition "{6B2F5A1000000101}" {
+        Code "cs_cz"
+        StringTableRuntime "{AC01CC607147BD17}Language/tcf_suits.cs_cz.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000102}" {
+        Code "de_de"
+        StringTableRuntime "{797FD65362E4AC37}Language/tcf_suits.de_de.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000103}" {
+        Code "en_us"
+        StringTableRuntime "{278F5C180817A936}Language/tcf_suits.en_us.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000104}" {
+        Code "es_es"
+        StringTableRuntime "{E2C31191E615C229}Language/tcf_suits.es_es.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000105}" {
+        Code "fr_fr"
+        StringTableRuntime "{596BE4A60096212B}Language/tcf_suits.fr_fr.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000106}" {
+        Code "it_it"
+        StringTableRuntime "{D9776B92ADB4A2D2}Language/tcf_suits.it_it.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000107}" {
+        Code "ja_jp"
+        StringTableRuntime "{C96CD60093C59279}Language/tcf_suits.ja_jp.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000108}" {
+        Code "ko_kr"
+        StringTableRuntime "{69D2FEAC00E89146}Language/tcf_suits.ko_kr.conf"
+       }
+       LanguageDefinition "{6B2F5A1000000109}" {
+        Code "pl_pl"
+        StringTableRuntime "{35A35856BE070D3A}Language/tcf_suits.pl_pl.conf"
+       }
+       LanguageDefinition "{6B2F5A100000010A}" {
+        Code "pt_br"
+        StringTableRuntime "{E0D4C29A85F9C780}Language/tcf_suits.pt_br.conf"
+       }
+       LanguageDefinition "{6B2F5A100000010B}" {
+        Code "ru_ru"
+        StringTableRuntime "{B595D6321880A2F6}Language/tcf_suits.ru_ru.conf"
+       }
+       LanguageDefinition "{6B2F5A100000010C}" {
+        Code "uk_ua"
+        StringTableRuntime "{3FCD83C474AE1CA3}Language/tcf_suits.uk_ua.conf"
+       }
+       LanguageDefinition "{6B2F5A100000010D}" {
+        Code "zh_cn"
+        StringTableRuntime "{E57DEDF94D0ECCBE}Language/tcf_suits.zh_cn.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+   PlatformHardware XBOX_ONE
+  }
+ }
+}

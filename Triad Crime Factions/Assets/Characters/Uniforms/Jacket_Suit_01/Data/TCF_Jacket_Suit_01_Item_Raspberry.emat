@@ -1,0 +1,4 @@
+MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.emat" {
+ BCRMap "{24F5CCF03DD998D1}Assets/Characters/Uniforms/Jacket_Suit_01/Data/TCF_Jacket_Suit_01_Item_Raspberry_BCR.edds"
+ NMOMap "{3627874FE1869C67}Assets/Characters/Uniforms/Jacket_Suit_01/Data/Jacket_Suit_01_Item_Brown_NMO.edds"
+}

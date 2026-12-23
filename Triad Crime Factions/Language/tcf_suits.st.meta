@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{0F5592B2FF2495B4}Language/tcf_suits.st"
+ Configurations {
+  StringTableResourceClass PC {
+  }
+  StringTableResourceClass XBOX_ONE : PC {
+  }
+  StringTableResourceClass XBOX_SERIES : PC {
+  }
+  StringTableResourceClass PS4 : PC {
+  }
+  StringTableResourceClass PS5 : PC {
+  }
+  StringTableResourceClass HEADLESS : PC {
+  }
+  StringTableResourceClass Xbox : PC {
+  }
+ }
+}

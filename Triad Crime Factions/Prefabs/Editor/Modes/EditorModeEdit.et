@@ -1,0 +1,21 @@
+SCR_EditorModeEntity : "{E56F54E533ACE527}Prefabs/Editor/Modes/EditorModeBase.et" {
+ ID "54F0A77282A3AA3B"
+ components {
+  SCR_PlacingEditorComponent "{5145484399BAA2E7}" {
+   m_Registries {
+    SCR_PlaceableEntitiesRegistry "{6B295ED8F195004E}" : "{6B295E572A030076}Configs/Editor/PlaceableEntities/Characters_MVD.conf" {
+    }
+    SCR_PlaceableEntitiesRegistry "{6B295ED8AB5F004F}" : "{6B295ECFC4900050}Configs/Editor/PlaceableEntities/Groups_MVD.conf" {
+    }
+    SCR_PlaceableEntitiesRegistry "{6B295ED8CEE50050}" : "{6B295ECF3D8D0051}Configs/Editor/PlaceableEntities/Characters_OPG_UDARNIK.conf" {
+    }
+    SCR_PlaceableEntitiesRegistry "{6B295ED88FC20051}" : "{6B295ECF073F0052}Configs/Editor/PlaceableEntities/Groups_OPG_UDARNIK.conf" {
+    }
+    SCR_PlaceableEntitiesRegistry "{6B295ED8267A0052}" : "{6B295ECFE5690053}Configs/Editor/PlaceableEntities/Characters_OPG_KAMENSKIE.conf" {
+    }
+    SCR_PlaceableEntitiesRegistry "{6B295ED80BAD0053}" : "{6B295ECFC4D70054}Configs/Editor/PlaceableEntities/Groups_OPG_KAMENSKIE.conf" {
+    }
+   }
+  }
+ }
+}

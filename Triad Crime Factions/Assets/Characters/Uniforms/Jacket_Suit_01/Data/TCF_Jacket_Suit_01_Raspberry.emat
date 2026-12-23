@@ -1,0 +1,10 @@
+MatPBRMulti : "{0FB93B007F4E3A39}Assets/_BaseMaterials/Characters_MatPBRMulti.emat" {
+ CavityFromAO 0.5
+ VFXMap "{6F46374B73C61051}Assets/Characters/Uniforms/Jacket_Suit_01/Data/Jacket_Suit_01_VFX.edds"
+ DirtUserOpacity 1
+ DirtOpacity 3
+ DirtRoughness 1
+ DirtBCRMap "{2DF0AA74E32748D4}Assets/Characters/Uniforms/Jacket_Suit_01/Data/TCF_Jacket_Suit_01_Raspberry_Blood_BCR.edds"
+ BCR_1 "{93D9A084B3892018}Assets/Characters/Uniforms/Jacket_Suit_01/Data/TCF_Jacket_Suit_01_Raspberry_BCR.edds"
+ NMO_1 "{0063AD53D7822E3E}Assets/Characters/Uniforms/Jacket_Suit_01/Data/Jacket_Suit_01_Brown_NMO.edds"
+}

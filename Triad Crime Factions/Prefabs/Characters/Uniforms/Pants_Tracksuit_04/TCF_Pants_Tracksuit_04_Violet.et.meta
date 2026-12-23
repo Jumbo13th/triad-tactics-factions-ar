@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B295E573B2AC81E}Prefabs/Characters/Uniforms/Pants_Tracksuit_04/TCF_Pants_Tracksuit_04_Violet.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

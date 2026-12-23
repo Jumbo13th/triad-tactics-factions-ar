@@ -1,0 +1,10 @@
+GameEntity : "{2B2B7640337D69C0}Prefabs/Characters/Uniforms/Jacket_WoolCoat_01/Jacket_WoolCoat_01_Charcoal_Karakul.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   MaxCumulativeVolume 6000
+   MaxItemSize 40 40 40
+   m_fMaxWeight 20
+  }
+ }
+}

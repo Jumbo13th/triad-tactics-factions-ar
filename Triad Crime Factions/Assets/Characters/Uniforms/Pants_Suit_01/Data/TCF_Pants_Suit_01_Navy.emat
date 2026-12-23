@@ -1,0 +1,9 @@
+MatPBRMulti : "{0FB93B007F4E3A39}Assets/_BaseMaterials/Characters_MatPBRMulti.emat" {
+ VFXMap "{2357676E8EC1FE26}Assets/Characters/Uniforms/Pants_Suit_01/Data/Pants_Suit_01_VFX.edds"
+ DirtUserOpacity 1
+ DirtOpacity 3
+ DirtRoughness 0.8
+ DirtBCRMap "{AD5FE0964BBE802D}Assets/Characters/Uniforms/Pants_Suit_01/Data/TCF_Pants_Suit_01_Navy_Blood_BCR.edds"
+ BCR_1 "{B04132206F8D6DF0}Assets/Characters/Uniforms/Pants_Suit_01/Data/TCF_Pants_Suit_01_Navy_BCR.edds"
+ NMO_1 "{4C501CC331FF4333}Assets/Characters/Uniforms/Pants_Suit_01/Data/Pants_Suit_01_Black_NMO.edds"
+}

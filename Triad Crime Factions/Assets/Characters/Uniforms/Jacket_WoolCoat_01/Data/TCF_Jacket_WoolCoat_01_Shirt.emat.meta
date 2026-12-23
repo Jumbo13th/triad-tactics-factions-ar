@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{85900A8F1A936DEE}Assets/Characters/Uniforms/Jacket_WoolCoat_01/Data/TCF_Jacket_WoolCoat_01_Shirt.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
+  }
+ }
+}

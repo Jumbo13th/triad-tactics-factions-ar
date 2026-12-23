@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B2B1DE00161A856}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Chistilshchik.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

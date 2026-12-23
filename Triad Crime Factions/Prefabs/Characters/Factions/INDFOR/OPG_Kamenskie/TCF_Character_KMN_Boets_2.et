@@ -1,0 +1,103 @@
+SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_BaseLoadout.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab ""
+      }
+      SCR_EquipmentStorageSlot WristwatchSlot {
+       Prefab "{6FD6C96121905202}Prefabs/Items/Equipment/Watches/Watch_Vostok.et"
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#TCF_Characters_KMN_Boets_2"
+    Icon "{EE0B4CDEA86FC24A}UI/Textures/DeployMenu/LoadoutIcons/LoadoutIcons.imageset"
+    IconSetName "EditableEntity_Character_Rifleman"
+    m_sFaction "OPG_KAMENSKIE"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_OPG_KAMENSKIE ROLE_RIFLEMAN
+    }
+   }
+  }
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate ""
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate ""
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate ""
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   WeaponTemplate ""
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
+   WeaponTemplate "{E535D6527F1D62E5}Prefabs/Weapons/Core/T33.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{355DF630258DEC6A}Prefabs/Characters/HeadGear/Ushanka_Civil/Ushanka_Civil_Brown_folded.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{6B299391122D0009}Prefabs/Characters/Uniforms/Jacket_LeatherCoat_01/TCF_Jacket_LeatherCoat_01_Black.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab ""
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{4A81276A4B5DB2BE}Prefabs/Characters/Uniforms/Pants_Suit_01/TCF_Pants_Suit_01_Navy.et"
+    }
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{7DC5BA961F31027E}Prefabs/Characters/Footwear/Shoes_Derby_01/Shoes_Derby_01_DarkBrown.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab ""
+    }
+    LoadoutSlotInfo Vest {
+     Prefab ""
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab ""
+    }
+    LoadoutSlotInfo Mask {
+     Prefab ""
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B295ED8234F000B}" {
+     Enabled 1
+     TargetStorage "Jacket/TCF_Jacket_LeatherCoat_01_Black.et"
+     PrefabsToSpawn {
+      "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B295ED8D3ED000C}" {
+     Enabled 1
+     TargetStorage "Pants/TCF_Pants_Suit_01_Navy.et"
+     PrefabsToSpawn {
+      "{DA23AF415B54AD5F}Prefabs/Items/Equipment/Radios/TCF_Phone_Mobile.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B295ED8B85E000D}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B295ED87490000E}" {
+     Enabled 0
+    }
+    ItemsInitConfigurationItem "{6B295ED8FAD5000F}" {
+     Enabled 0
+    }
+   }
+  }
+ }
+}

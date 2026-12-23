@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B295E57B8C082F1}Prefabs/Characters/Uniforms/Jacket_Olimpiyka_01/TCF_Jacket_Olimpiyka_01_Burgundy.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,15 @@
+GenericEntity : "{99453F041ACD971B}Prefabs/Characters/Vests/Vest_Kompakt/Vest_Kompakt_Black.et" {
+ ID "50D8C49B3558F152"
+ components {
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo Canteen {
+     Prefab ""
+    }
+    LoadoutSlotInfo Belt {
+     Prefab ""
+    }
+   }
+  }
+ }
+}

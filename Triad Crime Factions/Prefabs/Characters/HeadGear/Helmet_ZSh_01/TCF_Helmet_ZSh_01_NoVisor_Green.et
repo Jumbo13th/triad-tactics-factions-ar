@@ -1,0 +1,20 @@
+GameEntity : "{6B2AEF1445D9E9C7}Prefabs/Characters/HeadGear/Helmet_ZSh_01/TCF_Helmet_ZSh_01_NoVisor_base.et" {
+ ID "50D4E2187B1C4408"
+ components {
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{5244E443130B31B9}" {
+     Name "#TCF_Items_Helmet_ZSh_01_Green"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornMaterialsOverride {
+    "{DF9004D8F498B081}Assets/Characters/HeadGear/Helmet_ZSh_01/Data/TCF_Helmet_ZSh_01_NoVisor_Green.emat"
+   }
+   ItemMaterialsOverride {
+    "{DF9004D8F498B081}Assets/Characters/HeadGear/Helmet_ZSh_01/Data/TCF_Helmet_ZSh_01_NoVisor_Green.emat"
+   }
+  }
+ }
+}

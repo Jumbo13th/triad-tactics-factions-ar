@@ -1,0 +1,10 @@
+GameEntity : "{96C2CF6238FED9D3}Prefabs/Characters/Uniforms/Pants_Tracksuit_03/Pants_Tracksuit_03_Claret.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   MaxCumulativeVolume 4000
+   MaxItemSize 40 40 40
+   m_fMaxWeight 20
+  }
+ }
+}

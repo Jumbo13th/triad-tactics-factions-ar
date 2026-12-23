@@ -1,0 +1,8 @@
+MatPBRBasic : "{AD04B939A2C3F083}Assets/_BaseMaterials/Equipment_MatPBRBasic.emat" {
+ Emissive 1 1 1 1
+ EmissiveLV 0.5
+ SurfaceProperties "{DFAD927815FE1E61}Common/Materials/Game/Gadgets/gadget_plastic.gamemat"
+ EmissiveMap "{2B514D52CAB2076A}Assets/Items/Phone/Data/TCF_Phone_EM.edds"
+ BCRMap "{3C824275F02D3785}Assets/Items/Phone/Data/TCF_Phone_Burgundy_BCR.edds"
+ NMOMap "{BEA4460B8035F6BC}Assets/Items/Phone/Data/TCF_Phone_NMO.edds"
+}
