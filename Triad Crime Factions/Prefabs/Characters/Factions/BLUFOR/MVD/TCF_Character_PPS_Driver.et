@@ -50,7 +50,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Prefab "{6B2AE148ED70FA43}Prefabs/Characters/Uniforms/Jacket_R51/TCF_Jacket_R51_Noch91_Militia.et"
     }
     LoadoutSlotInfo ArmoredVest {
-     Prefab "{024CCBCB3AC559B9}Prefabs/Characters/Vests/Vest_Modul_3M/Vest_Modul_3M.et"
+     Prefab ""
     }
     LoadoutSlotInfo Pants {
      Prefab "{6B2965BEC5190002}Prefabs/Characters/Uniforms/Pants_Trousers_01/TCF_Pants_Trousers_01_DarkGrey.et"
@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_R51_Noch91_Militia.et"
      PrefabsToSpawn {
-      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{E5912E45754CD421}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Tracer.et" "{E5912E45754CD421}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Tracer.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et"
+      "{E5912E45754CD421}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Tracer.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8321C0002}" {

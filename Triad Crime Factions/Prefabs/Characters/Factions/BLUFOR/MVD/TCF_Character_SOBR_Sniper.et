@@ -30,7 +30,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
    WeaponTemplate ""
   }
   CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
-   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+   WeaponTemplate ""
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{F82DF06C1E34128E}Prefabs/Weapons/Rifles/VSS/Rifle_VSS.et"
@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Enabled 1
      TargetStorage "Jacket/Jacket_R51_Kamysh_SOBR.et"
      PrefabsToSpawn {
-      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et"
+      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8321C0002}" {
@@ -92,7 +92,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Enabled 1
      TargetStorage "Vest/Rig_Gorod_764_SOBR.et"
      PrefabsToSpawn {
-      "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+      "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et" "{8794B861EB63DB15}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_10Rnd.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED85F240004}" {

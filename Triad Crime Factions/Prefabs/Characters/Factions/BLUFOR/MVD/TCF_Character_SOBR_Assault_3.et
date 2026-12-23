@@ -30,7 +30,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
    WeaponTemplate "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
   }
   CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
-   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+   WeaponTemplate ""
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{C867CEF614892A30}Prefabs/Weapons/Rifles/AK74M/Rifle_AK74M_PlumMag.et"
@@ -50,7 +50,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Prefab "{E523D1AC267DD6F0}Prefabs/Characters/Uniforms/Jacket_R51/Jacket_R51_Noch91_SOBR.et"
     }
     LoadoutSlotInfo ArmoredVest {
-     Prefab "{024CCBCB3AC559B9}Prefabs/Characters/Vests/Vest_Modul_3M/Vest_Modul_3M.et"
+     Prefab ""
     }
     LoadoutSlotInfo Pants {
      Prefab "{288A01638E838E5E}Prefabs/Characters/Uniforms/Pants_R51/Pants_R51_Noch91.et"
@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Enabled 1
      TargetStorage "Jacket/Jacket_R51_Noch91_SOBR.et"
      PrefabsToSpawn {
-      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et"
+      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8321C0002}" {
@@ -92,7 +92,7 @@ SCR_ChimeraCharacter : "{6B295E577FBE0004}Prefabs/Characters/Factions/BLUFOR/MVD
      Enabled 1
      TargetStorage "Vest/TCF_Vest_Kompakt_Black.et"
      PrefabsToSpawn {
-      "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+      "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et" "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED85F240004}" {

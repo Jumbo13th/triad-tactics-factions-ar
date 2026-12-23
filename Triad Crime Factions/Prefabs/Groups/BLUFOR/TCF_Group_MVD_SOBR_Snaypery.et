@@ -83,6 +83,6 @@ SCR_AIGroup : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
  coords 0 0 0
  m_faction "MVD"
  m_aUnitPrefabSlots {
-  "{6B295E5714F94FEE}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_SOBR_Sniper_SVD.et" "{6B295E57FF12C70F}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_SOBR_Spotter.et"
+  "{6B295E57FF12C70F}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_SOBR_Spotter.et" "{6B295E577164001A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_SOBR_Sniper.et"
  }
 }
