@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_Dublenka_02_Brown.et"
      PrefabsToSpawn {
-      "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et"
+      "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D3ED000C}" {
