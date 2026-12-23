@@ -3,7 +3,7 @@ GameProject {
  GUID "6B295EF55148E972"
  TITLE "Triad Crime Factions"
  Dependencies {
-  "58D0FB3206B6F859" "595F2BF2F44836FB" "DEADC0DE00000001" "6912F9D48E9C8422" "620E584B1D2C96A4" "69835BB39580B1B7" "6910798D6DE6EA61" "61BD6595183FCEBD"
+  "58D0FB3206B6F859" "595F2BF2F44836FB" "DEADC0DE00000001" "6912F9D48E9C8422" "620E584B1D2C96A4" "69835BB39580B1B7" "6910798D6DE6EA61" "61BD6595183FCEBD" "694939A858760534"
  }
  Configurations {
   GameProjectConfig PC {
@@ -291,6 +291,63 @@ GameProject {
        LanguageDefinition "{6B2F5A100000010D}" {
         Code "zh_cn"
         StringTableRuntime "{E57DEDF94D0ECCBE}Language/tcf_suits.zh_cn.conf"
+       }
+      }
+     }
+     StringTableDefinition "{7C52A0110C010000}" {
+      StringTableSource "{C465EEF72E7F7015}Language/TCF_SpecialSignal.st"
+      Languages {
+       LanguageDefinition "{7C52A0110C010001}" {
+        Code "cs_cz"
+        StringTableRuntime "{3EEEEB2E0FBC9BDE}Language/TCF_SpecialSignal.cs_cz.conf"
+       }
+       LanguageDefinition "{7C52A0110C010002}" {
+        Code "de_de"
+        StringTableRuntime "{EB90F11D1C1F8AFE}Language/TCF_SpecialSignal.de_de.conf"
+       }
+       LanguageDefinition "{7C52A0110C010003}" {
+        Code "en_us"
+        StringTableRuntime "{B5607B5676EC8FFF}Language/TCF_SpecialSignal.en_us.conf"
+       }
+       LanguageDefinition "{7C52A0110C010004}" {
+        Code "es_es"
+        StringTableRuntime "{702C36DF98EEE4E0}Language/TCF_SpecialSignal.es_es.conf"
+       }
+       LanguageDefinition "{7C52A0110C010005}" {
+        Code "fr_fr"
+        StringTableRuntime "{CB84C3E87E6D07E2}Language/TCF_SpecialSignal.fr_fr.conf"
+       }
+       LanguageDefinition "{7C52A0110C010006}" {
+        Code "it_it"
+        StringTableRuntime "{4B984CDCD34F841B}Language/TCF_SpecialSignal.it_it.conf"
+       }
+       LanguageDefinition "{7C52A0110C010007}" {
+        Code "ja_jp"
+        StringTableRuntime "{5B83F14EED3EB4B0}Language/TCF_SpecialSignal.ja_jp.conf"
+       }
+       LanguageDefinition "{7C52A0110C010008}" {
+        Code "ko_kr"
+        StringTableRuntime "{FB3DD9E27E13B78F}Language/TCF_SpecialSignal.ko_kr.conf"
+       }
+       LanguageDefinition "{7C52A0110C010009}" {
+        Code "pl_pl"
+        StringTableRuntime "{A74C7F18C0FC2BF3}Language/TCF_SpecialSignal.pl_pl.conf"
+       }
+       LanguageDefinition "{7C52A0110C01000A}" {
+        Code "pt_br"
+        StringTableRuntime "{723BE5D4FB02E149}Language/TCF_SpecialSignal.pt_br.conf"
+       }
+       LanguageDefinition "{7C52A0110C01000B}" {
+        Code "ru_ru"
+        StringTableRuntime "{277AF17C667B843F}Language/TCF_SpecialSignal.ru_ru.conf"
+       }
+       LanguageDefinition "{7C52A0110C01000C}" {
+        Code "uk_ua"
+        StringTableRuntime "{AD22A48A0A553A6A}Language/TCF_SpecialSignal.uk_ua.conf"
+       }
+       LanguageDefinition "{7C52A0110C01000D}" {
+        Code "zh_cn"
+        StringTableRuntime "{7792CAB733F5EA77}Language/TCF_SpecialSignal.zh_cn.conf"
        }
       }
      }

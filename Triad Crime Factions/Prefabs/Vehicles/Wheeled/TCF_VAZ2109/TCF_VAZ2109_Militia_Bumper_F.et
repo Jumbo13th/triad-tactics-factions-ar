@@ -1,0 +1,13 @@
+GenericEntity : "{99C91AEE72A609BD}Prefabs/Vehicles/Wheeled/vaz_2109/VehParts/bumper_front.et" {
+ ID "68D00B5312FE7091"
+ components {
+  MeshObject "{68D00B5312FEE02D}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B0C00101}" {
+     SourceMaterial "1st"
+     AssignedMaterial "{5B2C8CE3C251AD98}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Body.emat"
+    }
+   }
+  }
+ }
+}

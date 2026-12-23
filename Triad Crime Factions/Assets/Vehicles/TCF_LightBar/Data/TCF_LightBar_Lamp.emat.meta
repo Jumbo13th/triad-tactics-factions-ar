@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ED97CF4113EDF6BA}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Lamp.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

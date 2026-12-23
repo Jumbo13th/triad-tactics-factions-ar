@@ -1,0 +1,24 @@
+GenericEntity : "{B1A96F754CC2525F}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/Doors/UAZ469_door_L02.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B100001E}" {
+     SourceMaterial "UAZ469_Body"
+     AssignedMaterial "{F415BD2031269070}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Sheet_Khaki.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B100001F}" {
+     SourceMaterial "UAZ469_Body_int_B4485C596220781A"
+     AssignedMaterial "{F3CE4AD3FC6244B8}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_SheetInt_Khaki.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{5AD4FD050A086870}" {
+   Slots {
+    RegisteringComponentSlotInfo DoorTop {
+     Prefab "{370875861928E0D6}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_door_L02_top_khaki.et"
+    }
+   }
+  }
+ }
+}

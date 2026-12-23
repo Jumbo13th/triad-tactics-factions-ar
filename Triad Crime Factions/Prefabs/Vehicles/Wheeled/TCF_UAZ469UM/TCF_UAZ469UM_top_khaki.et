@@ -1,0 +1,25 @@
+GenericEntity : "{6C842401F1937D98}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_top.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B1000027}" {
+     SourceMaterial "TCF_UAZ469UM_Top"
+     AssignedMaterial "{498EB6A5FC3E6393}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Top_Khaki.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B1000028}" {
+     SourceMaterial "TCF_UAZ469UM_Top_int"
+     AssignedMaterial "{75B8229EA30C3218}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Top_int_Khaki.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B1000029}" {
+     SourceMaterial "TCF_UAZ469UM_Marks"
+     AssignedMaterial "{3556EDB941328BDE}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Marks_Khaki.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B100002A}" {
+     SourceMaterial "TCF_UAZ469UM_Plate"
+     AssignedMaterial "{5A6E636188E2EC89}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Plate_Khaki.emat"
+    }
+   }
+  }
+ }
+}

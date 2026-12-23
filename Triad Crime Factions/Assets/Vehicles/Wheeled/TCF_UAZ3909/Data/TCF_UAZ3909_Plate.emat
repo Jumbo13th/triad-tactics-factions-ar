@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.62 0.62 0.62 1
+ DisablePriorityProbes 1
+ BCRMap "{FAC4354B91F32806}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Plate_BCR.edds"
+ NMOMap "{C21C8ED948847A98}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Plate_NMO.edds"
+}

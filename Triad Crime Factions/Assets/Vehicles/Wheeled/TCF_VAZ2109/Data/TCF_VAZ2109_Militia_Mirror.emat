@@ -1,0 +1,8 @@
+MatPBRBasic {
+ ReceiveShadow 0
+ DisablePriorityProbes 1
+ DisableInteriorProbes 1
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ MetalnessScale 0
+ BCRMap "{1B53E965ED99027A}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Mirror_BCR.edds"
+}

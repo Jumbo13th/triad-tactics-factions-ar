@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{9FBF96070D6FFBDF}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Sheet.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

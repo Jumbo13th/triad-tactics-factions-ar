@@ -1,0 +1,24 @@
+GenericEntity : "{D54F4B014BD04F95}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/Seats/UAZ469_seats_rear_CIV.et" {
+ ID "4B42E71698F5739C"
+ components {
+  SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+   CompartmentSlots {
+    CargoCompartmentSlot Passenger_l02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5AD4F813E67ECB18}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5AD4F813E67ECB6C}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_m02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5AD4F813E67ECB7E}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+   }
+  }
+ }
+}

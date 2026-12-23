@@ -1,0 +1,76 @@
+GenericEntity : "{A507D9AE39652BD6}Prefabs/Vehicles/Core/Vehicle_Part_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{58EAA38628E261B8}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_Top.xob"
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Body : "{C8F33AA9CC897E7D}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/UAZ469_HZ_VehPart.conf" {
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5C77025948537C40}" {
+      m_sWreckModel "{3D727CA79D65E84D}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_Top_Wreck.xob"
+      m_bDeleteAfterParentDestroyed 0
+     }
+    }
+   }
+  }
+  VehicleLightPortalComponent "{6B2A11D0B2000200}" {
+   PortalInfoList {
+    AnimVehicleLightPortal "{6B2A11D0B2000001}" {
+     ContextName "Door_L01"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000101}" {
+      Offset -0.835 1.27 0.36
+     }
+    }
+    AnimVehicleLightPortal "{6B2A11D0B2000002}" {
+     ContextName "Door_R01"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000102}" {
+      Offset 0.835 1.27 0.36
+     }
+     AnimDoorIndex 1
+    }
+    AnimVehicleLightPortal "{6B2A11D0B2000003}" {
+     ContextName "Door_L02"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000103}" {
+      Offset -0.835 1.27 -0.44
+     }
+     AnimDoorIndex 2
+    }
+    AnimVehicleLightPortal "{6B2A11D0B2000004}" {
+     ContextName "Door_R02"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000104}" {
+      Offset 0.835 1.27 -0.44
+     }
+     AnimDoorIndex 3
+    }
+    VehicleLightPortal "{6B2A11D0B2000005}" {
+     ContextName "Window_F"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000105}" {
+      Offset 0 1.645 0.66
+     }
+    }
+    VehicleLightPortal "{6B2A11D0B2000006}" {
+     ContextName "Window_Rear"
+     PortalPositionInfo PointInfo "{6B2A11D0B2000106}" {
+      Offset 0 1.66 -1.735
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{6B2A11D0B2000201}" {
+   Slots {
+    RegisteringComponentSlotInfo Window_rear {
+     Prefab "{46D4A18C26E40F12}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_window_tail.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+   }
+  }
+ }
+ {
+  GameEnvironmentProbeEntity : "{5B5408B8D1284397}Prefabs/Vehicles/Wheeled/UAZ469/Probes/UAZ469_Probe_roof_canvas.et" {
+   ID "6B2A11D0B2000202"
+   coords 0 1.295 -0.474
+  }
+ }
+}

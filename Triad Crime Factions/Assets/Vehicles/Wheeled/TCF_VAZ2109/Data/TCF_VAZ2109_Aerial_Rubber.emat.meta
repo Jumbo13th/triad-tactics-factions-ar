@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{256811956B98D11A}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Aerial_Rubber.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

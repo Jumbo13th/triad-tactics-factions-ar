@@ -1,0 +1,11 @@
+MatPBRBasicGlass {
+ Color 0.153 0.195 0.231 1
+ DisablePriorityProbes 1
+ RoughnessScale 0.8
+ MetalnessScale 0.25
+ DielectricReflectance 0.16
+ BCRMap "{F49C09D49A4766A3}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Glass_BCR.edds"
+ OpacityMap "{B0F1EB6F024355DA}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Glass_A.edds"
+ ManualCascadesShadows 1
+ FresnelPower 2.045
+}

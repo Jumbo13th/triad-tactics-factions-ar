@@ -1,0 +1,167 @@
+Vehicle : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69951899A4595217}" {
+      m_sDefaultOccupantPrefab "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r01 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69951899A45952B4}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_l02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69951899A4595284}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69951899A45952DA}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   LODFactors {
+    1.4 1.36 0.87 0.56 0.35 0.12 0.0215
+   }
+   Materials {
+    MaterialAssignClass "{6995189A02719BE2}" {
+     SourceMaterial "1st"
+     AssignedMaterial "{5B2C8CE3C251AD98}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Body.emat"
+    }
+    MaterialAssignClass "{6995189A02719A39}" {
+     SourceMaterial "2nd"
+     AssignedMaterial "{A929B14CC0867E6A}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Body_02.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B0C00402}" {
+     SourceMaterial "Mirrors"
+     AssignedMaterial "{0BAF8F56A05588A3}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Mirror.emat"
+    }
+    MaterialAssignClass "{6B2A11D0B0C00403}" {
+     SourceMaterial "decals"
+     AssignedMaterial "{A2B1F6C6A0DC1525}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Decals.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#TCF_Vehicles_VAZ2109"
+    m_sFaction "MVD"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE TRAIT_PASSENGERS_SMALL
+    }
+    m_aAutoLabels {
+     FACTION_MVD SIZE_M VEHICLE_CAR
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo fender_l {
+     Prefab "{18ED7F33E6F4CD91}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Fender_L.et"
+    }
+    RegisteringComponentSlotInfo fender_r {
+     Prefab "{65F593CB8367F108}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Fender_R.et"
+    }
+    RegisteringComponentSlotInfo bumper_front {
+     Prefab "{B45E9E2D1C79FC07}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Bumper_F.et"
+    }
+    RegisteringComponentSlotInfo bumper_back {
+     Prefab "{E24E297D5A9BD4E9}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Bumper_R.et"
+    }
+    RegisteringComponentSlotInfo window_front {
+     Prefab ""
+    }
+    RegisteringComponentSlotInfo windscreen {
+     Prefab "{66443B917F23AA3D}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Window_F.et"
+    }
+    RegisteringComponentSlotInfo signs {
+     Prefab "{9DDA6D62E9380032}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Signs.et"
+     InheritParentSkeleton 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo LicensePlate_F {
+     Prefab "{3D38390DED4DB529}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Plate.et"
+    }
+    RegisteringComponentSlotInfo LicensePlate_R {
+     Prefab "{3D38390DED4DB529}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Plate.et"
+    }
+    RegisteringComponentSlotInfo LightBar {
+     Offset 0 1.387 -0.2
+     Prefab "{0E13F334D3F5EC4B}Prefabs/Vehicles/TCF_LightBar/TCF_LightBar.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo LightBar_R {
+     Offset 0 1.387 -0.2
+     Prefab "{77871CADA8121887}Prefabs/Vehicles/TCF_LightBar/TCF_LightBar_Dome.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo LightBar_L {
+     Offset 0 1.387 -0.2
+     Angles 0 180 0
+     Prefab "{77871CADA8121887}Prefabs/Vehicles/TCF_LightBar/TCF_LightBar_Dome.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{75EAF448F9EB93A1}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{75EAF448F9EB93A1}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{75EAF448F9EB93A1}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Wheel.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{75EAF448F9EB93A1}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Wheel.et"
+    }
+    RegisteringComponentSlotInfo spare_wheel {
+     Prefab "{75EAF448F9EB93A1}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Wheel.et"
+    }
+   }
+  }
+  SCR_VehicleSoundComponent "{55C2E66AD4EF2CA6}" {
+   Filenames + {
+    "{CFB4239008B42BF1}Sounds/Vehicles/TCF_SpecialSignal/TCF_Siren.acp"
+   }
+   SoundPoints {
+    SoundPointInfo TCF_Siren {
+     Offset 0 1.467 -0.05
+    }
+   }
+  }
+  TCF_SpecialSignalComponent "{6B2A11D0B0C00700}" {
+   m_aLamps {
+    TCF_SpecialSignalLamp "{6B2A11D0B0C00701}" {
+     m_sSlotName "LightBar_R"
+     m_vFilament 0.3 0.126 0
+    }
+    TCF_SpecialSignalLamp "{6B2A11D0B0C00702}" {
+     m_sSlotName "LightBar_L"
+     m_vFilament 0.3 0.126 0
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   additionalActions {
+    TCF_SpecialSignalUserAction "{6B2A11D0B0C00710}" {
+     ParentContextList {
+      "light_switch"
+     }
+     VisibilityRange 1
+     "Sort Priority" 1
+    }
+   }
+  }
+ }
+}

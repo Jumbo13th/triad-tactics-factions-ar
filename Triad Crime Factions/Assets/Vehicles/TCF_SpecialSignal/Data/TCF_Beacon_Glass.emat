@@ -1,0 +1,15 @@
+MatPBRBasicGlass {
+ Emissive 1 1 1 1
+ EmissiveLV 0
+ EmissiveAbsoluteLV 0
+ SortBias 1
+ DisablePriorityProbes 1
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ EmissiveMap "{5E87F4A40377CFBA}Assets/Vehicles/TCF_SpecialSignal/Data/TCF_Beacon_Glass_EM.edds"
+ BCRMap "{2B4407EB606C0170}Assets/Vehicles/TCF_SpecialSignal/Data/TCF_Beacon_Glass_BCR.edds"
+ OpacityMap "{F19947EC9CEA0F9A}Assets/Vehicles/TCF_SpecialSignal/Data/TCF_Beacon_Glass_A.edds"
+ NMOMap "{139CBC79B91B53EE}Assets/Vehicles/TCF_SpecialSignal/Data/TCF_Beacon_Glass_NMO.edds"
+ FresnelPower 2
+ RefractionIntensity 0
+}

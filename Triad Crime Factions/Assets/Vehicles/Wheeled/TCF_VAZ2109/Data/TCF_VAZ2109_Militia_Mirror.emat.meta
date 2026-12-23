@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0BAF8F56A05588A3}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Mirror.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

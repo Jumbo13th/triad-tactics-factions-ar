@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BAC900DCE76DFCA6}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

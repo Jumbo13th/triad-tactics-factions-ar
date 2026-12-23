@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5A0871F00BC6514D}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Signs.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

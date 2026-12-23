@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E24E297D5A9BD4E9}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Bumper_R.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

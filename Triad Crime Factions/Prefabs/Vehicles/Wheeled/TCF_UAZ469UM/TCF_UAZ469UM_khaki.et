@@ -1,0 +1,52 @@
+Vehicle : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#TCF_Vehicles_UAZ469_Khaki"
+    m_Image "{C86581E9D501D178}UI/Textures/EditorPreviews/Vehicles/Wheeled/UAZ469/UAZ469_covered_CIV_forest.edds"
+   }
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B1000024}" {
+     AssignedMaterial "{F3CE4AD3FC6244B8}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_SheetInt_Khaki.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Shell {
+     Prefab "{A8EE9A13F1288C31}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_shell_khaki.et"
+    }
+    RegisteringComponentSlotInfo Roof {
+     Prefab "{4843DFFCAAFF6FDE}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_top_khaki.et"
+    }
+    RegisteringComponentSlotInfo Door_L01 {
+     Prefab "{9DCE7741AA3D9D3E}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_door_L01_khaki.et"
+    }
+    RegisteringComponentSlotInfo Door_R01 {
+     Prefab "{507A82DEF1E6BE7B}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_door_R01_khaki.et"
+    }
+    RegisteringComponentSlotInfo Door_L02 {
+     Prefab "{DD3E56641C211F79}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_door_L02_khaki.et"
+    }
+    RegisteringComponentSlotInfo Door_R02 {
+     Prefab "{108AA3FB47FA3C3C}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_door_R02_khaki.et"
+    }
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{DBA7E3ED6477C968}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_wheel_khaki.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{DBA7E3ED6477C968}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_wheel_khaki.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{DBA7E3ED6477C968}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_wheel_khaki.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{DBA7E3ED6477C968}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_wheel_khaki.et"
+    }
+   }
+  }
+ }
+}

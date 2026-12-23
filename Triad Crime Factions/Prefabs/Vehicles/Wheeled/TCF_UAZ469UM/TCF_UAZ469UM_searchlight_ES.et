@@ -1,0 +1,8 @@
+GameEntity : "{0AFE09DBDCE81C2D}Prefabs/Vehicles/Wheeled/UAZ469/Lights/Searchlight_UAZ_ES.et" {
+ ID "54DEF484EE00449D"
+ components {
+  MeshObject "{54DEF48745980A1F}" {
+   Object "{D90A9E0D00190A5C}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_Searchlight_ES.xob"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ DisablePriorityProbes 1
+ BCRMap "{139807EC8EB62152}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Fittings_BCR.edds"
+ NMOMap "{2B40BC7E57C173CC}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Fittings_NMO.edds"
+}

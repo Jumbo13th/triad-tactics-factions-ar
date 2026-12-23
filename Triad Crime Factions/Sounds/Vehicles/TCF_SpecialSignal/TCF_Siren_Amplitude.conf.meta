@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CC01028D593D747B}Sounds/Vehicles/TCF_SpecialSignal/TCF_Siren_Amplitude.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

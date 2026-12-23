@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{C80D1C743DB0293E}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Plate_BCR.edds"
+ NMOMap "{F0D5A7E6E4C77BA0}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Plate_NMO.edds"
+}

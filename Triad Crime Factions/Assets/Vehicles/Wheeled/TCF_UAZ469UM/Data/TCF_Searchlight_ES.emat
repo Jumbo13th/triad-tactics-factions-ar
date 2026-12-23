@@ -1,0 +1,10 @@
+MatPBRBasic {
+ Emissive 1 0.86 0.62 1
+ EmissiveAbsoluteLV 0
+ EmissiveLV 6
+ DisablePriorityProbes 1
+ CastShadow 0
+ EmissiveMap "{EEA9EAECEC833BFF}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_EM.edds"
+ BCRMap "{D96A79C36BDDACBE}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_ES_BCR.edds"
+ NMOMap "{E1B2C251B2AAFE20}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_ES_NMO.edds"
+}

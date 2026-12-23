@@ -1,0 +1,17 @@
+GameEntity : "{A50B7F75B249F351}Prefabs/Vehicles/Core/Lights/VehicleEmissiveSurface_Base.et" {
+ ID "54DEF484EE00449D"
+ components {
+  MeshObject "{54DEF48745980A1F}" {
+   Object "{46876A4F3CCF9208}Assets/Vehicles/TCF_LightBar/TCF_LightBar_Dome.xob"
+  }
+  SCR_DamageManagerComponent "{607AD7DE2D704BD9}" {
+   "Additional hit zones" {
+    SCR_LightHitZone Light {
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5F0F0909DF77353D}" {
+      m_sWreckModel "{CCEC87CF67E69371}Assets/Vehicles/TCF_LightBar/TCF_LightBar_Dome_Broken.xob"
+     }
+    }
+   }
+  }
+ }
+}

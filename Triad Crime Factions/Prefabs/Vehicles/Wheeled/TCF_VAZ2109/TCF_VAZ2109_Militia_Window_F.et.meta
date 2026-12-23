@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{66443B917F23AA3D}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Window_F.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

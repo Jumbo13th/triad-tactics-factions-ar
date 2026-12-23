@@ -1,0 +1,9 @@
+MatPBRMulti : "{1C66C15CF00CE120}Assets/Vehicles/Wheeled/vaz_2109_car/Data/wheels.emat" {
+ GlobalMCRMap "{876C45D8F89AC425}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Wheel_MCR.edds"
+ Color_2 0.10 0.098 0.094 1
+ Color_1 0.56 0.56 0.55 1
+ BCR_1 "{6390F3AA091C74E1}Assets/_SharedData/Metal/ST_MetalPaint_Mate_1m_BCR.edds"
+ NMO_1 "{0D074FB526BA3473}Assets/_SharedData/Metal/ST_Metal_Fine01_1m_NMO.edds"
+ Roughness_1 1.95
+ Metalness_1 0.2
+}

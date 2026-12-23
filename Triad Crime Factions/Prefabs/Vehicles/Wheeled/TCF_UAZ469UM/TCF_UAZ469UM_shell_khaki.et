@@ -1,0 +1,13 @@
+GenericEntity : "{2D91F1155B246EBC}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_shell.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B1000026}" {
+     SourceMaterial "TCF_UAZ469UM_Sheet"
+     AssignedMaterial "{F415BD2031269070}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Sheet_Khaki.emat"
+    }
+   }
+  }
+ }
+}

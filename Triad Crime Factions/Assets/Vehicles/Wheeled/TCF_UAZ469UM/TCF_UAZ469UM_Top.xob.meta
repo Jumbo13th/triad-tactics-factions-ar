@@ -1,0 +1,132 @@
+MetaFileClass {
+ Name "{58EAA38628E261B8}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_Top.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{6B2E856677FF4642}" {
+     SourceMaterial "TCF_UAZ469UM_Top"
+     AssignedMaterial "{B575591EFA97CD53}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Top.emat"
+    }
+    MaterialAssignClass "{6B2E856677FF55F7}" {
+     SourceMaterial "TCF_UAZ469UM_Top_int"
+     AssignedMaterial "{4138C5BDBF4BE98F}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Top_int.emat"
+    }
+    MaterialAssignClass "{6B2E856677FF5F45}" {
+     SourceMaterial "TCF_UAZ469UM_Parts"
+     AssignedMaterial "{BD8E562DE2C2B20B}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Parts.emat"
+    }
+    MaterialAssignClass "{6B2E856677FF675B}" {
+     SourceMaterial "TCF_UAZ469UM_Plate"
+     AssignedMaterial "{FBC425D4E052D8BE}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Plate.emat"
+    }
+    MaterialAssignClass "{6B2E856677FF6ED5}" {
+     SourceMaterial "TCF_UAZ469UM_Marks"
+     AssignedMaterial "{79524DD2F22773E6}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Marks.emat"
+    }
+    MaterialAssignClass "{6B2E856677EE86FA}" {
+     SourceMaterial "dummyvolume_D3975B51F51E6BD5"
+     AssignedMaterial "{D3975B51F51E6BD5}Common/Materials/dummyvolume.emat"
+    }
+    MaterialAssignClass "{6B2E856677EE86E5}" {
+     SourceMaterial "m_PRT_Doors_half_CE936A913B4C878C"
+     AssignedMaterial "{CE936A913B4C878C}Assets/_SharedMaterials/VehicleParts/m_PRT_Doors_half.emat"
+    }
+    MaterialAssignClass "{6B2E856677EE86E7}" {
+     SourceMaterial "m_PRT_windows_7F41239123A6DE22"
+     AssignedMaterial "{7F41239123A6DE22}Assets/_SharedMaterials/VehicleParts/m_PRT_Windows.emat"
+    }
+   }
+   VolumeParams {
+    VolumeParam BOXVOL_Body_Export {
+     Lerp 0
+     Ev 0
+     FarEvBias 0
+    }
+    VolumeParam BOXVOL_UnderBoard_Export {
+     Lerp 0
+     Ev 0
+     FarEvBias 0
+    }
+   }
+   MeshParams {
+    MeshParam TCF_UAZ469UM_Top {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_VC_roof {
+     LayerPreset "VehicleComplex"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_VC_side_L {
+     LayerPreset "VehicleComplex"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_VC_side_R {
+     LayerPreset "VehicleComplex"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_VC_tail {
+     LayerPreset "VehicleComplex"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_VS_vehiclesimple_cabin_002 {
+     LayerPreset "VehicleSimple"
+     SurfaceProperties {
+      "{D3A4A761377F28DE}Common/Materials/Game/VehicleParts/vehicle_body.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UTM_FV_body {
+     LayerPreset "FireView"
+     SurfaceProperties {
+      "{962A3D033BAD4606}Common/Materials/Game/Metal/metal_3mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6B2E856677F1689D}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.13 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6B2E856677F176FE}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6B2E856677F177A9}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6B2E856677F17C5B}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6B2E856677F17DD5}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6B2E856677F17AA0}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

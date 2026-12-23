@@ -1,0 +1,52 @@
+MetaFileClass {
+ Name "{2DFAF17A17E1C242}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_FogLight.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{6B2EA6EAF5F45380}" {
+     SourceMaterial "TCF_UAZ469UM_FogLight"
+     AssignedMaterial "{C0BBA63E67E30798}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_FogLight.emat"
+    }
+   }
+   MeshParams {
+    MeshParam TCF_UAZ469UM_FogLight {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_FG_lens {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{8D1F0255D835F302}Common/Materials/Game/Glass/glass_2mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6B2EA6EAF5F703E6}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.13 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6B2EA6EAF5F70383}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6B2EA6EAF5F70367}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6B2EA6EAF5F7037F}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6B2EA6EAF5F70355}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6B2EA6EAF5F70321}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

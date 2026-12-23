@@ -1,0 +1,21 @@
+GenericEntity : "{A507D9AE39652BD6}Prefabs/Vehicles/Core/Vehicle_Part_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{32DF53821F7D2708}Assets/Vehicles/Wheeled/TCF_UAZ3909/TCF_UAZ3909_Parts.xob"
+   LODFactors {
+    0.5 0.15 0.02 0.005
+   }
+  }
+  RigidBody "{4B42E71692C2FB79}" {
+   Enabled 0
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Default : "{20D6C595AE450F55}Prefabs/Vehicles/Core/Configs/HitZones/VehiclePart_HZ.conf" {
+     HZDefault 1
+    }
+   }
+  }
+ }
+}

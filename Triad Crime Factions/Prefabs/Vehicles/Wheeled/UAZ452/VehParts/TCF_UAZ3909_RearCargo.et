@@ -1,0 +1,47 @@
+GenericEntity : "{C76CB4DD7D9AA85C}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/VehPart_UAZ452_CIV_rearCargo_van.et" {
+ ID "4B42E71698F5739C"
+ components {
+  SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+   CompartmentSlots {
+    CargoCompartmentSlot Passenger_l02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{60A8BC67804BCD28}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_l03 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE5216DA4E8A}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_l04 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE5216746B51}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_l05 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE5210A206F9}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{60A8BC67804BCD57}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r03 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE52133D345E}" {
+      m_sDefaultOccupantPrefab "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et"
+     }
+    }
+   }
+  }
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{7C52A0110B2D0050}" {
+     SourceMaterial "uaz452_interior_1"
+     AssignedMaterial "{DAE90DD405C512D4}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Bench_1.emat"
+    }
+   }
+  }
+ }
+}

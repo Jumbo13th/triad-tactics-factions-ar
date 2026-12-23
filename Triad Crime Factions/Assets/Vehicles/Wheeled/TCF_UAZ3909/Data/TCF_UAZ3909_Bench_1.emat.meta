@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DAE90DD405C512D4}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Bench_1.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

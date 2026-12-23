@@ -1,0 +1,7 @@
+MatPBRMulti : "{12E71EF58E4DBDE7}Assets/Vehicles/Wheeled/UAZ452/Data/uaz452_interior_1.emat" {
+ AOScale 0.988
+ GlobalNMOMap "{06D03752BC7DAB81}Assets/Vehicles/Wheeled/UAZ452/Data/uaz452_interior_1_benches_NMO.edds"
+ AOTexcoordsFromBCR 0
+ Color_3 0.05 0.052 0.048 1
+ Color_1 0.175 0.185 0.172 1
+}

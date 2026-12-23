@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{47629F44C3B8ABB2}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_ES.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,6 @@
+MatPBRMulti : "{D1F1DD9AE3DC919D}Assets/Vehicles/Wheeled/UAZ469/Data/UAZ469_Body_CIV_BLUE.emat" {
+ DisablePriorityProbes 0
+ Color_1 0.375 0.39 0.375 1
+ Color_2 0.150 0.139 0.120 1
+ MaskOffset_2 -0.05
+}

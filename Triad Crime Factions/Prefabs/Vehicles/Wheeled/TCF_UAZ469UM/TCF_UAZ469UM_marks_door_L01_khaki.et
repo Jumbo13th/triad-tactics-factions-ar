@@ -1,0 +1,13 @@
+GenericEntity : "{F7F0D05EAA96BCB5}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_marks_door_L01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B100001A}" {
+     SourceMaterial "TCF_UAZ469UM_Marks"
+     AssignedMaterial "{3556EDB941328BDE}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Marks_Khaki.emat"
+    }
+   }
+  }
+ }
+}

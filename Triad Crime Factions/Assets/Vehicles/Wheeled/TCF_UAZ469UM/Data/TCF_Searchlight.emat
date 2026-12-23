@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{59E723C45888BE8C}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_BCR.edds"
+ NMOMap "{613F985681FFEC12}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_NMO.edds"
+}

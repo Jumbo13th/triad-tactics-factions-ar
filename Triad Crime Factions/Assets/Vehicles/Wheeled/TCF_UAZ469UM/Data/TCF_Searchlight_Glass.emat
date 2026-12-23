@@ -1,0 +1,10 @@
+MatPBRBasic {
+ ZWrite 0
+ Sort translucent
+ CastShadow 0
+ DisablePriorityProbes 1
+ BlendMode AlphaBlend
+ BCRMap "{1BB2D84D140784B1}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_Glass_BCR.edds"
+ NMOMap "{236A63DFCD70D62F}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_Glass_NMO.edds"
+ OpacityMap "{7A4EC360D887A70B}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_Searchlight_Glass_A.edds"
+}

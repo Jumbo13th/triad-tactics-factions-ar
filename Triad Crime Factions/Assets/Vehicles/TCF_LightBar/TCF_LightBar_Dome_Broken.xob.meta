@@ -1,0 +1,47 @@
+MetaFileClass {
+ Name "{CCEC87CF67E69371}Assets/Vehicles/TCF_LightBar/TCF_LightBar_Dome_Broken.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   MaterialAssigns {
+    MaterialAssignClass "{6B2E8A31B597E906}" {
+     SourceMaterial "TCF_LightBar_Glass"
+     AssignedMaterial "{BAC900DCE76DFCA6}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass.emat"
+    }
+    MaterialAssignClass "{6B2E8A31B597ECE6}" {
+     SourceMaterial "TCF_LightBar_Lamp"
+     AssignedMaterial "{ED97CF4113EDF6BA}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Lamp.emat"
+    }
+   }
+   MeshParams {
+    MeshParam TCF_LightBar_Dome_Broken {
+    }
+   }
+   Common TXOCommonClass "{6B2E8A31B596B900}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.13 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6B2E8A31B596BAEB}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6B2E8A31B596BA5F}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6B2E8A31B596BB84}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6B2E8A31B596BBD7}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6B2E8A31B596BBEB}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

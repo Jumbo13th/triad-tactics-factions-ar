@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3D38390DED4DB529}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Plate.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

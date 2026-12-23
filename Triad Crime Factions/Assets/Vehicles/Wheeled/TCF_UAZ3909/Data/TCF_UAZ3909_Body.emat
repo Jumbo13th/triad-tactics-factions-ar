@@ -1,0 +1,25 @@
+MatPBRMulti : "{0B26CD1D86CDA51B}Assets/Vehicles/Wheeled/UAZ452/Data/uaz452_body.emat" {
+ MaskMap "{320E58C6BA540EC6}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Body_MASK.edds"
+ MaskRedScale 1
+ Enabled_4 1
+ Color_4 0.165 0.152 0.134 1
+ BCR_4 "{15A4D0147C0F3804}Assets/_SharedData/Plaster/ST_Plaster_Damaged_01_BCR.edds"
+ NMO_4 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ MaskSharpness_4 1
+ Mask_4 
+ Roughness_4 1.4
+ Enabled_3 1
+ Color_3 0.014 0.04 0.165 1
+ BCR_3 
+ MaskSharpness_3 4
+ Mask_3 
+ DetNormal_3 0.1
+ Roughness_3 0.32
+ Color_2 0.17 0.098 0.06 1
+ Color_1 0.215 0.225 0.21 1
+ BCR_1 
+ NMO_1 "{839CBC1678749998}Assets/_SharedData/Metal/ST_MetalPaint_Coated_1m_NMO.edds"
+ DetNormal_1 0.1
+ Roughness_1 0.3
+ Metalness_1 0
+}

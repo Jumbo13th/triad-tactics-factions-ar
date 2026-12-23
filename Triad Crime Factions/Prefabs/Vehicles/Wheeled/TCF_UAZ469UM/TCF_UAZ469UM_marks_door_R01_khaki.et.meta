@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{87FA9A8B095273C0}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_marks_door_R01_khaki.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

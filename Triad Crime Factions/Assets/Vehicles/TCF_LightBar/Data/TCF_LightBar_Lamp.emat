@@ -1,0 +1,9 @@
+MatPBRBasic {
+ Emissive 1 1 1 1
+ EmissiveLV 0
+ EmissiveAbsoluteLV 0
+ DisablePriorityProbes 1
+ EmissiveMap "{3FC22BCA53B9B04C}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_EM.edds"
+ BCRMap "{3A147BBACC56EB12}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_BCR.edds"
+ NMOMap "{02CCC0281521B98C}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_NMO.edds"
+}

@@ -1,0 +1,424 @@
+AudioClass {
+ signals {
+  SignalClass "37901" {
+   id 37901
+   name "Signal Occlusion"
+   tl -100.991 -395.237
+   res "{D4A1555B02A77EDA}Sounds/_SharedData/Signals/Vehicles/Vehicles_Occlusion_OutsideVehicleSource.sig"
+   inputsport {
+    45 55 103 111
+   }
+   outputsport {
+    74
+   }
+   inputvalues {
+    0 0 0 0
+   }
+   inputvaluesmin {
+    0 0 0 0
+   }
+   inputvaluesmax {
+    1 1 10000 1
+   }
+  }
+  SignalClass "39949" {
+   id 39949
+   name "Signal Reverb"
+   tl 375 35
+   res "{76CBB40EF7F227B6}Sounds/_SharedData/Signals/Reverb/Reverb_Base.sig"
+   inputsport {
+    1 35 112
+   }
+   outputsport {
+    39 105 107 106 110
+   }
+   inputvalues {
+    40 0 0
+   }
+   inputvaluesmin {
+    0 0 0
+   }
+   inputvaluesmax {
+    100 1 16000
+   }
+  }
+ }
+ sounds {
+  SoundClass "35849" {
+   id 35849
+   name "SOUND_TCF_SIREN"
+   version 5
+   tl 139 -50.75
+   ctl 0 -21
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "40978:65" {
+       id 40978
+       port 65
+      }
+     }
+    }
+   }
+   outState 36875
+   outStatePort 17415
+   delayTime 250
+   transformation Offset
+   offsetName "TCF_Siren"
+  }
+ }
+ mixers {
+  MixerClass "36875" {
+   id 36875
+   name "OutputState"
+   version 4
+   tl 625.888 -48
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:17415" {
+     id 17415
+     links {
+      ConnectionClass "35849:65" {
+       id 35849
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:197639" {
+     id 197639
+     links {
+      ConnectionClass "45085:65" {
+       id 45085
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:300039" {
+     id 300039
+     links {
+      ConnectionClass "46109:65" {
+       id 46109
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:301063" {
+     id 301063
+     links {
+      ConnectionClass "48157:65" {
+       id 48157
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:302087" {
+     id 302087
+     links {
+      ConnectionClass "47133:65" {
+       id 47133
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    239075392 0
+   }
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ shaders {
+  ShaderClass "40978" {
+   id 40978
+   name "Shader Siren"
+   version 5
+   tl -104.455 -50
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "44060:65" {
+       id 44060
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "42003:65" {
+       id 42003
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "43029:65" {
+       id 43029
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "24580:65" {
+       id 24580
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   ITD 0
+  }
+ }
+ amplitudes {
+  AmplitudeClass "42003" : "{CC01028D593D747B}Sounds/Vehicles/TCF_SpecialSignal/TCF_Siren_Amplitude.conf" {
+   id 42003
+   version 5
+   tl -101.075 -469.891
+   parent "{CC01028D593D747B}Sounds/Vehicles/TCF_SpecialSignal/TCF_Siren_Amplitude.conf"
+  }
+ }
+ frequency {
+  FrequencyClass "43029" : "{0005FE42A6D80399}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_DynamicUpdate.conf" {
+   id 43029
+   version 5
+   tl -102.645 -151.587
+   parent "{0005FE42A6D80399}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_DynamicUpdate.conf"
+   ins {
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "37901:74" {
+       id 37901
+       port 74
+      }
+     }
+    }
+   }
+   pi {
+    16 0
+   }
+   pu {
+    16 0
+   }
+  }
+ }
+ banks_local {
+  BankLocalClass "24580" {
+   id 24580
+   name "Siren"
+   version 7
+   tl -316.174 -40.795
+   Volume -14
+   "Loop count" 255
+   "Termination Fade Out" 200
+   "Fade in time" 60
+   "Infinite loop" 1
+   "Terminate Loop" 0
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{B4B1E9111DBDF5BC}Sounds/Vehicles/TCF_SpecialSignal/Samples/TCF_Siren_Wail_Loop.wav"
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "16412" {
+   id 16412
+   name "Spatiality"
+   version 5
+   tl -90.253 -457.096
+   spatialFactor 1
+  }
+  SpatialityClass "44060" {
+   id 44060
+   name "Spatiality"
+   version 5
+   tl -100.325 -546.141
+   spatialFactor 1
+  }
+ }
+ auxOuts {
+  AuxOutClass "45085" {
+   id 45085
+   name "AuxOut Reverb EXT"
+   version 5
+   tl 375.87 236.15
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "35849:5" {
+       id 35849
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "39949:105" {
+       id 39949
+       port 105
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   pu {
+    2 0
+   }
+   OSPort 197639
+  }
+  AuxOutClass "46109" {
+   id 46109
+   name "AuxOut Reverb INT Small"
+   version 5
+   tl 374.56 337.573
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "35849:5" {
+       id 35849
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "39949:107" {
+       id 39949
+       port 107
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "39949:39" {
+       id 39949
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   pu {
+    6 0
+   }
+   OSPort 300039
+  }
+  AuxOutClass "47133" {
+   id 47133
+   name "AuxOut Reverb INT Large"
+   version 5
+   tl 374.56 593.573
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "35849:5" {
+       id 35849
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "39949:110" {
+       id 39949
+       port 110
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "39949:39" {
+       id 39949
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   pu {
+    6 0
+   }
+   OSPort 302087
+  }
+  AuxOutClass "48157" {
+   id 48157
+   name "AuxOut Reverb INT Medium"
+   version 5
+   tl 374.56 465.573
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "35849:5" {
+       id 35849
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "39949:106" {
+       id 39949
+       port 106
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "39949:39" {
+       id 39949
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   pu {
+    6 0
+   }
+   OSPort 301063
+  }
+ }
+ groups {
+  GroupClass "34819" {
+   id 34819
+   name "TCF Siren"
+   children {
+    35849 36875 37901 39949 40978 42003 43029 44060 45085 46109 47133 48157
+   }
+   parent -1
+   Color 1 0.502 0 0.1
+  }
+ }
+ version 2
+}

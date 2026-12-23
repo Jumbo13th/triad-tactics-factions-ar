@@ -1,0 +1,13 @@
+GenericEntity : "{396F6E91EEFAA141}Prefabs/Vehicles/Wheeled/vaz_2109/VehParts/Fender_R_Pearl.et" {
+ ID "6995189A747F79AC"
+ components {
+  MeshObject "{6995189A747F7991}" {
+   Materials {
+    MaterialAssignClass "{6995189A2EA0EE65}" {
+     SourceMaterial "1st"
+     AssignedMaterial "{5B2C8CE3C251AD98}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Body.emat"
+    }
+   }
+  }
+ }
+}

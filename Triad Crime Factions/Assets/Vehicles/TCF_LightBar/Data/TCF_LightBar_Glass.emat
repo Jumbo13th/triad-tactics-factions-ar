@@ -1,0 +1,17 @@
+MatPBRBasicGlass {
+ Emissive 1 1 1 1
+ EmissiveLV 0
+ EmissiveAbsoluteLV 0
+ SortBias 1
+ DisablePriorityProbes 1
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ EmissiveMap "{9E36EE05A2E9AB02}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass_EM.edds"
+ BCRMap "{B6A1419F6956EC92}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass_BCR.edds"
+ OpacityMap "{22D4254B2BB61075}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass_A.edds"
+ NMOMap "{8E79FA0DB021BE0C}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_Glass_NMO.edds"
+ FresnelPower 2
+ RefractionIntensity 0
+ NormalPower 0.35
+ RoughnessScale 1.6
+}

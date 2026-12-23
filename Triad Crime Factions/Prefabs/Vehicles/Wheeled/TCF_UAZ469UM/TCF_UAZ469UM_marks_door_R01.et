@@ -1,0 +1,17 @@
+GenericEntity : "{A507D9AE39652BD6}Prefabs/Vehicles/Core/Vehicle_Part_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{16FA52AE5ADE7834}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_MarksDoor_R01.xob"
+  }
+  RigidBody "{4B42E71692C2FB79}" {
+   Enabled 0
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Marks : "{C8F33AA9CC897E7D}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/UAZ469_HZ_VehPart.conf" {
+    }
+   }
+  }
+ }
+}

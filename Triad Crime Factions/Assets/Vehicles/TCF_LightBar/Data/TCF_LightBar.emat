@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{3A147BBACC56EB12}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_BCR.edds"
+ NMOMap "{02CCC0281521B98C}Assets/Vehicles/TCF_LightBar/Data/TCF_LightBar_NMO.edds"
+}

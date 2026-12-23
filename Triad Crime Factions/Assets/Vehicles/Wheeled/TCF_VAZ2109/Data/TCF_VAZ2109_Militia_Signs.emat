@@ -1,0 +1,8 @@
+MatPBRBasic {
+ Sort decal
+ CastShadow 0
+ BlendMode AlphaBlend
+ BCRMap "{5305437B28800CCD}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Signs_BCR.edds"
+ OpacityMap "{6525D6EAD6DDBA6C}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Signs_A.edds"
+ NMOMap "{6BDDF8E9F1F75E53}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Signs_NMO.edds"
+}

@@ -1,0 +1,13 @@
+GenericEntity : "{374FF3A49F0891B0}Prefabs/Vehicles/Wheeled/vaz_2109/VehParts/vaz_2109_wheels/vaz_2109_wheel_01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B0C00301}" {
+     SourceMaterial "wheels"
+     AssignedMaterial "{2A05A2C32538E22F}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Wheel.emat"
+    }
+   }
+  }
+ }
+}

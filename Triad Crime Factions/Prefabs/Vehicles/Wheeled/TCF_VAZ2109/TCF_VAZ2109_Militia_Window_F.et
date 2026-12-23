@@ -1,0 +1,13 @@
+GenericEntity : "{BBE80DC2E2ACC82C}Prefabs/Vehicles/Wheeled/vaz_2109/Dst/vaz_2109_window_front.et" {
+ ID "54ACA4E7EDB33945"
+ components {
+  MeshObject "{54ACA4E7F43678F8}" {
+   Materials {
+    MaterialAssignClass "{6B2A11D0B0C00401}" {
+     SourceMaterial "vaz_2109_glassMain"
+     AssignedMaterial "{B3F8A6A1BF3DA5CB}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Glass.emat"
+    }
+   }
+  }
+ }
+}

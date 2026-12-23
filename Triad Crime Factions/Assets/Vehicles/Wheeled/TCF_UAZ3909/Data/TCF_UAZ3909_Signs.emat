@@ -1,0 +1,11 @@
+MatPBRDecal {
+ Color 1 1 1 1
+ SortBias 15
+ CastShadow 0
+ DisablePriorityProbes 1
+ AlphaTest 0.1
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ BCRMap "{61CC6A4484C30DF5}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Signs_BCR.edds"
+ OpacityMap "{5864F342932A1138}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Signs_A.edds"
+}

@@ -1,0 +1,8 @@
+GenericEntity : "{558222C2CA74C63B}Prefabs/Vehicles/Generic/VehParts/LicensePlate_01/LicensePlate_01_base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{17AFBE7A6DAB6619}Assets/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia_Plate.xob"
+  }
+ }
+}

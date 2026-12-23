@@ -1,0 +1,3 @@
+MatPBRBasic : "{68F0E8D6DBF42C57}Assets/Vehicles/Wheeled/vaz_2109_car/Data/decals.emat" {
+ OpacityMap "{A2D55879C99C00D9}Assets/Vehicles/Wheeled/TCF_VAZ2109/Data/TCF_VAZ2109_Militia_Decals_A.edds"
+}

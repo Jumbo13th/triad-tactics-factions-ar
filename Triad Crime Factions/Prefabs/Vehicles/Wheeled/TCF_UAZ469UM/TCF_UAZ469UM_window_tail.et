@@ -1,0 +1,8 @@
+GenericEntity : "{D74DE46244BF823E}Prefabs/Vehicles/Wheeled/UAZ469/dst/UAZ469_window_base.et" {
+ ID "54ACA4E7EDB33945"
+ components {
+  MeshObject "{54ACA4E7F43678F8}" {
+   Object "{531EFFF0C839714C}Assets/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_GlassTail.xob"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+MatPBRDecal {
+ AlphaTest 0.1
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ BCRMap "{5B1D85271E81B84D}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Marks_BCR.edds"
+ OpacityMap "{F15D52799FB6E86B}Assets/Vehicles/Wheeled/TCF_UAZ469UM/Data/TCF_UAZ469UM_Marks_A.edds"
+}

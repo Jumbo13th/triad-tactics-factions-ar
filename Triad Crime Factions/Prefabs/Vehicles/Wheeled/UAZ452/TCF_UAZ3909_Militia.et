@@ -1,0 +1,145 @@
+Vehicle : "{1F514A6916B34568}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE51EB5C6FB7}" {
+      m_sDefaultOccupantPrefab "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r01 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{6596EE51EE2C960C}" {
+      m_sDefaultOccupantPrefab "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et"
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{7C52A0110B2D0001}" {
+     SourceMaterial "uaz452_body"
+     AssignedMaterial "{7872FE92899602B5}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Body.emat"
+    }
+    MaterialAssignClass "{7C52A0110B2D0040}" {
+     SourceMaterial "uaz452_interior_1"
+     AssignedMaterial "{745BF03A113FE5B8}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Interior_1.emat"
+    }
+    MaterialAssignClass "{7C52A0110B2D0041}" {
+     SourceMaterial "uaz452_interior_2"
+     AssignedMaterial "{2AB3D979AEB26BB7}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Interior_2.emat"
+    }
+    MaterialAssignClass "{7C52A0110B2D0042}" {
+     SourceMaterial "uaz452_body_int_E7C7BC562DD82947"
+     AssignedMaterial "{73BB1F522A65DC71}Assets/Vehicles/Wheeled/TCF_UAZ3909/Data/TCF_UAZ3909_Body_Int.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#TCF_Vehicles_UAZ452"
+    m_sFaction "MVD"
+    m_aAutoLabels {
+     FACTION_MVD SIZE_M VEHICLE_CAR
+    }
+    m_Image "{4D190C6904649B3D}UI/Textures/EditorPreviews/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_grey.edds"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo RearCargo {
+     Prefab "{7C9EEE5065721C1A}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_RearCargo.et"
+    }
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{ACF24BB8C58D7395}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_Wheel_Front.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{ACF24BB8C58D7395}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_Wheel_Front.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{EEE84318B1BBF41A}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_Wheel_Back.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{EEE84318B1BBF41A}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_Wheel_Back.et"
+    }
+    RegisteringComponentSlotInfo Cross {
+     Prefab "{7017BA823547C107}Prefabs/Vehicles/Wheeled/UAZ452/VehParts/TCF_UAZ3909_Parts.et"
+    }
+    RegisteringComponentSlotInfo SearchlightBody {
+     Offset -0.42 2.056 1.42
+     Prefab "{466D58AFEAD63828}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_Searchlight.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Beacon {
+     Offset 0 2.0712 0.55
+     Prefab "{5D4C636FC0A8ACC7}Prefabs/Vehicles/TCF_SpecialSignal/TCF_Beacon.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+   }
+  }
+  BaseLightManagerComponent "{51E210F17D2534F7}" {
+   LightSlots {
+    SCR_LightSlot "{51E21B909C65FFD4}" : "{BC5990B6EFDADBAF}Prefabs/Vehicles/Core/Lights/Light_Searchlight.conf" {
+     LightPositionInfo EntitySlotInfo "{51E210F3C28C768C}" {
+      Offset -0.42 2.1840 1.48
+      Angles -2.5 0 0
+     }
+     ParentSurface "Searchlight"
+    }
+   }
+   EmissiveSurfaceSlots {
+    SCR_EmissiveLightSurfaceSlot Searchlight {
+     Offset -0.42 2.056 1.42
+     Prefab "{998411C49B524ED0}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_searchlight_ES.et"
+     RegisterDamage 1
+     LightType 0x400 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{551C92CB73FBFFD8}" : "{5791BFE041AC34CC}Prefabs/Vehicles/Core/LightSurfaces/LightSurface_SearchLight.conf" {
+      }
+     }
+    }
+   }
+   LightAction {
+    SCR_LightsSearchLightUserAction "{51E210F16E9BADCA}" : "{7446937341419009}Prefabs/Vehicles/Core/Lights/UA_Searchlight.conf" {
+     ParentContextList {
+      "light_switch"
+     }
+     VisibilityRange 1
+     "Sort Priority" 3
+    }
+   }
+  }
+  SCR_VehicleSoundComponent "{55C2E66AD4EF2CA6}" {
+   Filenames + {
+    "{CFB4239008B42BF1}Sounds/Vehicles/TCF_SpecialSignal/TCF_Siren.acp"
+   }
+   SoundPoints {
+    SoundPointInfo TCF_Siren {
+     Offset 0 2.15 0.72
+    }
+   }
+  }
+  TCF_SpecialSignalComponent "{7C52A0110B2D0010}" {
+   m_aLamps {
+    TCF_SpecialSignalLamp "{7C52A0110B2D0011}" {
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   additionalActions {
+    TCF_SpecialSignalUserAction "{7C52A0110B2D0020}" {
+     ParentContextList {
+      "light_searchlight_switch"
+     }
+     VisibilityRange 1
+     "Sort Priority" 1
+    }
+   }
+  }
+ }
+}

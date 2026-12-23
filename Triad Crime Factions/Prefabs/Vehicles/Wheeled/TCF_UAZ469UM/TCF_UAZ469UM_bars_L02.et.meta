@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{126683B3ACE6C29A}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_bars_L02.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
