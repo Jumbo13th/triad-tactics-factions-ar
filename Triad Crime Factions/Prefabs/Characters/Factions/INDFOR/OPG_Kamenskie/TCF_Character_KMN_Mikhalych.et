@@ -53,7 +53,7 @@ SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab ""
+     Prefab "{355DF630258DEC6A}Prefabs/Characters/HeadGear/Ushanka_Civil/Ushanka_Civil_Brown_folded.et"
     }
     LoadoutSlotInfo Jacket {
      Prefab "{33EDB1A0B89894A3}Prefabs/Characters/Uniforms/Jacket_Suit_01/TCF_Jacket_Suit_01_Raspberry.et"

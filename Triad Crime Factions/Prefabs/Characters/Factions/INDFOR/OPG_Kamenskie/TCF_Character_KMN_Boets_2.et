@@ -39,7 +39,7 @@ SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG
    WeaponTemplate ""
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
-   WeaponTemplate "{E535D6527F1D62E5}Prefabs/Weapons/Core/T33.et"
+   WeaponTemplate "{880A80C1FD1AE546}Prefabs/Weapons/Handguns/APS/Handgun_APS.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_LeatherCoat_01_Black.et"
      PrefabsToSpawn {
-      "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+      "{DFC0532A49E17C39}Prefabs/Weapons/Magazines/aps_magazine/Magazine_9x18_APS_20rnd_Ball.et" "{DFC0532A49E17C39}Prefabs/Weapons/Magazines/aps_magazine/Magazine_9x18_APS_20rnd_Ball.et" "{DFC0532A49E17C39}Prefabs/Weapons/Magazines/aps_magazine/Magazine_9x18_APS_20rnd_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D3ED000C}" {
