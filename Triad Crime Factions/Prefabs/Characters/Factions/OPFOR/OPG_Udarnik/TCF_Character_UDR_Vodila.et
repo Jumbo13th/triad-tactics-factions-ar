@@ -33,7 +33,7 @@ SCR_ChimeraCharacter : "{6B2B1DE00777B534}Prefabs/Characters/Factions/OPFOR/OPG_
    WeaponTemplate ""
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate ""
+   WeaponTemplate "{E7A3BA1F06C057FF}Prefabs/Weapons/Shotguns/Double Barrel/BC_Shotgun_Double_Barrel_Sawed_Off.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
    WeaponTemplate ""
@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE00777B534}Prefabs/Characters/Factions/OPFOR/OPG_
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_Kozhanka_02_Olimp_Black_Bottle.et"
      PrefabsToSpawn {
-      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+      "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{8B853CDD11BA916E}Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et" "{B0DFDF7AAA9C5D39}Prefabs/Weapons/Magazines/Buckshot 00/BC_Shell_12ga_Buckshot_00.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D5A10007}" {

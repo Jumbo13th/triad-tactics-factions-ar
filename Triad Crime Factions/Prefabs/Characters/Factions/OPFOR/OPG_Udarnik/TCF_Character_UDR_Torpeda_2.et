@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE00777B534}Prefabs/Characters/Factions/OPFOR/OPG_
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_Kozhanka_02_Olimp_Black_Black.et"
      PrefabsToSpawn {
-      "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et"
+      "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et" "{C32378A7B2D344C9}Prefabs/Weapons/Magazines/AK74/Magazine_545x39_AK_6L23_Pulm_30rnd_Last_5Tracer.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D5A10007}" {

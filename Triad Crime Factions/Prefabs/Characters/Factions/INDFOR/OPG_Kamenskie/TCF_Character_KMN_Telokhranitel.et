@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE0EF0990EF}Prefabs/Characters/Factions/INDFOR/OPG
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_Suit_01_Navy.et"
      PrefabsToSpawn {
-      "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et"
+      "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et" "{4A1982B11AB321A0}Prefabs/Weapons/Magazines/Magazine_9x18_vz61_20rnd_Base.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D3ED000C}" {

@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE00777B534}Prefabs/Characters/Factions/OPFOR/OPG_
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_Kozhanka_02_Olimp_Brown_Black.et"
      PrefabsToSpawn {
-      "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
+      "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{00E0BE909F7BF5B5}Prefabs/Weapons/Core/T33Magazine.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D5A10007}" {

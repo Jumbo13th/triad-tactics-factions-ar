@@ -78,7 +78,7 @@ SCR_ChimeraCharacter : "{6B2B1DE00777B534}Prefabs/Characters/Factions/OPFOR/OPG_
      Enabled 1
      TargetStorage "Jacket/TCF_Jacket_NylonWinter_01_Olive.et"
      PrefabsToSpawn {
-      "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et"
+      "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et" "{6B7833896FE0741C}Prefabs/Weapons/Magazines/AK55_Mag/Magazine_762x39_metal_AK_30rnd_57N231.et"
      }
     }
     ItemsInitConfigurationItem "{6B295ED8D5A10007}" {
