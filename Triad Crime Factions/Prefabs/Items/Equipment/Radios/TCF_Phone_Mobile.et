@@ -25,16 +25,16 @@ GenericEntity : "{5879D8E9C56E358D}Prefabs/Items/Core/Radio_base.et" {
      Weight 0.17
      SizeSetupStrategy Manual
      ItemVolume 150
-     RestingUP Backward
-     RestingAdditiveOffsetLS 0 0 -0.04
-     RestingAdditiveRotationLS 0 24.2 0
+     RestingUP Forward
+     RestingAdditiveOffsetLS 0 0 0
+     RestingAdditiveRotationLS -29.45 8.85 0
     }
     ItemAnimationAttributes ItemAnimationAttributes "{5A6CAA8CFDE548B4}" {
-     AnimationInstance "{903E4A0B96B34B8F}Assets/Items/Equipment/workspaces/MX991_player.asi"
+     AnimationInstance "{5B6413B9125EE731}Assets/Items/Equipment/workspaces/Radio_R148_player.asi"
      AnimationAttachments {
       AnimationAttachmentInfo "{5A6CAA8CF412C7E0}" {
-       AnimGraph "{82906ACD75DF8523}Assets/Items/Equipment/workspaces/Flashlight_MX991.agr"
-       AnimInstance "{903E4A0B96B34B8F}Assets/Items/Equipment/workspaces/MX991_player.asi"
+       AnimGraph "{4512B6E152A948B4}Assets/Items/Equipment/workspaces/Radio_R148.agr"
+       AnimInstance "{5B6413B9125EE731}Assets/Items/Equipment/workspaces/Radio_R148_player.asi"
        BindingName "Gadget"
       }
      }
@@ -42,14 +42,14 @@ GenericEntity : "{5879D8E9C56E358D}Prefabs/Items/Core/Radio_base.et" {
     }
     CustomAttributes {
      PreviewRenderAttributes "{563D3423A90ABB56}" {
-      CameraPreset Back
-      CameraOrbitAngles -15 0 0
+      CameraPreset Front
+      CameraOrbitAngles -12 14 -11
       CameraDistanceToItem 1
       FOV 10
      }
      SCR_VONPreviewAttributes "{5D707E054190B8A2}" {
-      CameraPreset Back
-      CameraOrbitAngles -15 0 30
+      CameraPreset Front
+      CameraOrbitAngles -12 14 19
       CameraDistanceToItem 0.7
       FOV 32
      }
@@ -63,14 +63,14 @@ GenericEntity : "{5879D8E9C56E358D}Prefabs/Items/Core/Radio_base.et" {
   }
   RigidBody "{5A30BAE7673C63D3}" {
    Mass 0.17
-   CenterOfMass 0.006 0.111 0.03
+   CenterOfMass 0.0321 0.1206 0.0066
    LinearDamping 0.5
    AngularDamping 0.5
    ModelGeometry 1
    CCDRadius 0.012
   }
   SCR_RadioComponent "{5A30BAE7673C63D4}" {
-   m_eAnimVariable MX991
+   m_eAnimVariable R148
    m_iRadioType R148
   }
   ActionsManagerComponent "{508AB5952B584B2E}" {
@@ -78,21 +78,21 @@ GenericEntity : "{5879D8E9C56E358D}Prefabs/Items/Core/Radio_base.et" {
     UserActionContext "{508AC2ABEC97066C}" {
      ContextName "default"
      Position PointInfo "{508AC2ABEAC4A0F5}" {
-      Offset 0.006 0.111 0.03
+      Offset 0.0321 0.1206 0.0066
      }
      Radius 0.12
     }
     UserActionContext "{5A6CAA8CDCA54F97}" {
      ContextName "knob_channel"
      Position PointInfo "{5A6CAA8CD756C926}" {
-      Offset 0.006 0.09 0.024
+      Offset 0.0287 0.1086 0.0279
      }
      Radius 0.15
     }
     UserActionContext "{5AD2CBA91FF57240}" {
      ContextName "knob_toggle"
      Position PointInfo "{5AD2CBA9093D683A}" {
-      Offset 0.006 0.18 0.034
+      Offset 0.0251 0.1832 -0.0346
      }
      Radius 0.1
     }
