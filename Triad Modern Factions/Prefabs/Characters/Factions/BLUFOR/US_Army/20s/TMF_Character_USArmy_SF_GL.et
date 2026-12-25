@@ -18,6 +18,9 @@ SCR_ChimeraCharacter : "{A98D8F1D9C0CCA7A}Prefabs/Characters/Factions/BLUFOR/RHS
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{320FA1CD5B1D5601}Prefabs/Characters/Footwear/Boots_USMC_Combat/Footwear_USMC_Combat.et"
+    }
     LoadoutSlotInfo Vest {
      Prefab "{DD96843B2AAD3A5A}Prefabs/Characters/Vests/Vest_JPC/variants/Vest_JPC_ronin_RGR4.et"
     }

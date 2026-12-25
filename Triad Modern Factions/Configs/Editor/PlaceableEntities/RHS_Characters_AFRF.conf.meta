@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{63E22ACA6C4B007B}Configs/Editor/PlaceableEntities/RHS_Characters_AFRF.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

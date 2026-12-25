@@ -1,0 +1,19 @@
+Turret : "{7150F81B3D0E0F44}Prefabs/Vehicles/Wheeled/K17/Turret_K17_Berezok_tan.et" {
+ ID "51ACD0965653D003"
+ components {
+  RHS_TurretDestructionComponent "{607CAC85F74C57A9}" {
+   m_sUndamagedModel ""
+   m_sDestroyedModel ""
+  }
+  SCR_DamageManagerComponent "{51ACD09C524A7924}" {
+   "Additional hit zones" {
+    SCR_VehicleHitZone Traverse {
+     "Kinetic multiplier" 1
+    }
+   }
+  }
+  WeaponSlotComponent "{5CE63AF8CC840DCE}" {
+   WeaponTemplate "{651D3D00BD83EDEB}Prefabs/Weapons/HeavyWeapons/9M133/TMF_Weapon_9M133_tan.et"
+  }
+ }
+}

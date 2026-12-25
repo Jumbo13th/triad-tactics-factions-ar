@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{28596A8BBA3D68FE}Configs/Editor/PlaceableEntities/RHS_Characters_USAF.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

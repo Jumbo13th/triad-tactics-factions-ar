@@ -25,10 +25,13 @@ SCR_ChimeraCharacter : "{07E10ECB688D4EE0}Prefabs/Characters/Factions/BLUFOR/RHS
    }
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{52CD31579C1D483B}Prefabs/Weapons/Rifles/M4A1/Variants/TMF_Rifle_M4A1_URGI_145_RIS_Raider_VCOG_AP.et"
+   WeaponTemplate "{E9B1B083E8145EEC}Prefabs/Weapons/Rifles/M4A1/Variants/TMF_Rifle_M4A1_URGI_145_RIS_Raider_SU230_AP.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{21B331B5FA807997}Prefabs/Characters/Footwear/Boots_Rocky_SV2/Footwear_Rocky_SV2.et"
+    }
     LoadoutSlotInfo Back {
      Prefab "{46D824AAD12330B2}Prefabs/Items/Equipment/Backpacks/backpack_511_rush12/Backpack_511_rush12_Coy.et"
     }

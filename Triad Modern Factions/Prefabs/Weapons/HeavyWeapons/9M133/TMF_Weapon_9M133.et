@@ -1,0 +1,16 @@
+GenericEntity : "{203814F3F5398909}Prefabs/Weapons/HeavyWeapons/9M133/Weapon_9M133.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SCR_MuzzleInMagComponent "{5C8E9821DD9B9C9A}" {
+     ProjectilePosition InventoryStorageSlot missile {
+      PivotID "Muzzle_01.003"
+      Offset 0 0 -0.6
+     }
+     ProjectileVisible 0
+    }
+   }
+  }
+ }
+}
